@@ -1,0 +1,7 @@
+The data files in data/ (experiment result files and target banks) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Copyright (c) 2026 Byounghwa Lee, Sehyeong Kang, Inho Hong.
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The real-world networks used in the paper are NOT redistributed here; they remain under the terms
+of their original sources (see "Real networks" in README.md) and are fetched by a download script.

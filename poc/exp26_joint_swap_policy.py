@@ -1,0 +1,406 @@
+"""
+Experiment 26: Joint Multi-Objective Swap Policy (GNN + REINFORCE) — ML Candidate 2
+
+Motivation
+----------
+CHDGN's stages each optimize ONE metric in isolation, which is exactly why they
+interfere (Stage 4 raises C, Stage 6 perturbs λ₂). A single degree-preserving
+double-edge swap changes ALL FIVE metrics at once. A policy that *sees all five
+residuals* and scores swaps by their JOINT effect can navigate trade-offs a
+per-metric greedy cannot — attacking interference at the swap level rather than
+brute-forcing it with n_passes.
+
+Why this can beat greedy where exp09/11/15 failed
+-------------------------------------------------
+  • Multi-objective, not single-metric → genuine room over per-metric greedy.
+  • DENSE potential-based reward (Δ mean|residual| every swap) → no zero-gradient.
+  • Tractable: ONE swap + ONE metric eval ≈ 0.07s (the expensive part of the
+    stages is doing *thousands* of swaps; here the policy picks them one at a time).
+
+Formulation
+-----------
+  State   : GNN node embeddings (cheap features → 2-layer GCN) + 5-dim residual.
+  Action  : sample K=32 candidate degree-preserving double-edge swaps; the policy
+            scores each from the 4 endpoint embeddings + global residual; softmax
+            → categorical sample. Degree sequence is exactly preserved.
+  Reward  : Φ(s')-Φ(s),  Φ = -mean_i |residual_i|   (+ solve bonus, - step cost)
+  Episode : start from a CHDGN forward-sweep graph; up to T swaps.
+
+Agent : 2-layer GCN encoder + swap-scorer MLP, trained with REINFORCE + baseline.
+Baseline: CHDGN(n_passes=5) on the same scenario/seeds (from exp25 helpers).
+
+Usage
+-----
+    python poc/exp26_joint_swap_policy.py 2>&1 | tee poc/results/exp26_log.txt
+"""
+
+import logging
+import random
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
+
+import networkx as nx
+import numpy as np
+import pandas as pd
+import scipy.sparse as sp
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+
+from chdgn import CHDGN, ConstraintSpec
+from chdgn.metrics import compute_metrics
+from chdgn.stages import (
+    Stage1DegreeSequence, Stage2Clustering, Stage3PathLength,
+    Stage4Community, Stage5SpectralGap, Stage6Assortativity,
+)
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s  %(levelname)s  %(message)s", datefmt="%H:%M:%S",
+)
+logger = logging.getLogger(__name__)
+logging.getLogger("chdgn").setLevel(logging.WARNING)
+
+RESULTS_DIR = Path(__file__).parent / "results"
+RESULTS_DIR.mkdir(exist_ok=True)
+
+N_NODES = 200
+AVG_DEG = 6.0
+KEYS = ["clustering", "avg_path_length", "modularity", "spectral_gap", "assortativity"]
+TOL = {
+    "clustering": 0.05, "avg_path_length": 0.30, "modularity": 0.05,
+    "spectral_gap": 0.03, "assortativity": 0.05,
+}
+# All 5 paper scenarios (A,B from exp21; C,D,E from exp24). State includes the
+# scenario-agnostic residual vector, so ONE policy trains on the mix and is
+# evaluated on all five vs the fixed n_passes=5 baseline (same stage caps).
+SCENARIOS = {
+    "A": dict(clustering=0.25, avg_path_length=3.70, modularity=0.55, spectral_gap=0.15, assortativity=-0.10),
+    "B": dict(clustering=0.25, avg_path_length=3.70, modularity=0.55, spectral_gap=0.12, assortativity=-0.20),
+    "C": dict(clustering=0.35, avg_path_length=3.80, modularity=0.60, spectral_gap=0.09, assortativity=+0.15),
+    "D": dict(clustering=0.20, avg_path_length=3.40, modularity=0.52, spectral_gap=0.16, assortativity=+0.05),
+    "E": dict(clustering=0.28, avg_path_length=3.70, modularity=0.57, spectral_gap=0.10, assortativity=-0.18),
+}
+STAGE_CLASSES = [
+    Stage2Clustering, Stage3PathLength, Stage4Community,
+    Stage5SpectralGap, Stage6Assortativity,
+]
+STAGE_CFG = {"stage2": {"max_iterations": 30_000}, "stage5": {"max_iterations": 3_000}}
+
+K_CANDIDATES = 32
+T_SWAPS = 25
+EMB_DIM = 32
+SOLVE_BONUS = 5.0
+STEP_COST = 0.02
+DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+
+def make_spec(params):
+    return ConstraintSpec(n_nodes=N_NODES, avg_degree=AVG_DEG, tolerances=TOL, **params)
+
+
+# ── Cheap node features (no betweenness) ──────────────────────────────────────
+def cheap_node_features(G: nx.Graph) -> np.ndarray:
+    nodes = list(range(G.number_of_nodes()))
+    deg = np.array([G.degree(n) for n in nodes], dtype=np.float32)
+    clu = nx.clustering(G)
+    clu = np.array([clu[n] for n in nodes], dtype=np.float32)
+    tri = nx.triangles(G)
+    tri = np.array([tri[n] for n in nodes], dtype=np.float32)
+    and_ = np.zeros(len(nodes), dtype=np.float32)
+    for i, n in enumerate(nodes):
+        nbrs = list(G.neighbors(n))
+        if nbrs:
+            and_[i] = np.mean([G.degree(nb) for nb in nbrs])
+    X = np.stack([
+        deg / max(deg.max(), 1.0),
+        clu,
+        tri / max(tri.max(), 1.0),
+        and_ / max(and_.max(), 1.0),
+    ], axis=1)
+    return X  # (N, 4)
+
+
+def norm_adj(G: nx.Graph, n: int) -> torch.Tensor:
+    """Symmetric normalized adjacency  D^-1/2 (A+I) D^-1/2  as dense tensor."""
+    A = nx.to_scipy_sparse_array(G, nodelist=range(n), format="csr", dtype=np.float32)
+    A = A + sp.eye(n, dtype=np.float32)
+    d = np.asarray(A.sum(axis=1)).flatten()
+    dinv = 1.0 / np.sqrt(np.maximum(d, 1e-8))
+    Dinv = sp.diags(dinv)
+    An = (Dinv @ A @ Dinv).toarray()
+    return torch.tensor(An, device=DEVICE)
+
+
+# ── Policy: 2-layer GCN encoder + swap scorer ─────────────────────────────────
+class SwapPolicy(nn.Module):
+    def __init__(self, in_dim=4, emb=EMB_DIM, res_dim=5):
+        super().__init__()
+        self.w1 = nn.Linear(in_dim, emb)
+        self.w2 = nn.Linear(emb, emb)
+        # scorer: 4 endpoint embeddings + global residual → score
+        self.scorer = nn.Sequential(
+            nn.Linear(4 * emb + res_dim, 64), nn.ReLU(),
+            nn.Linear(64, 1),
+        )
+        # value head (baseline) from mean-pooled embedding + residual
+        self.value = nn.Sequential(
+            nn.Linear(emb + res_dim, 64), nn.ReLU(), nn.Linear(64, 1),
+        )
+
+    def encode(self, An, X):
+        h = F.relu(self.w1(An @ X))
+        h = F.relu(self.w2(An @ h))
+        return h  # (N, emb)
+
+    def score(self, h, cand, res):
+        # cand: (K,4) long endpoint indices; res: (5,)
+        e = h[cand]                      # (K,4,emb)
+        e = e.reshape(e.shape[0], -1)    # (K,4*emb)
+        r = res.unsqueeze(0).expand(e.shape[0], -1)
+        return self.scorer(torch.cat([e, r], dim=1)).squeeze(1)  # (K,)
+
+    def baseline(self, h, res):
+        pooled = h.mean(dim=0)
+        return self.value(torch.cat([pooled, res], dim=0)).squeeze()
+
+
+# ── Candidate swaps (degree-preserving) ───────────────────────────────────────
+def sample_candidates(G: nx.Graph, k: int) -> list[tuple]:
+    """Sample up to k valid double-edge swaps: edges (a,b),(c,d) -> (a,d),(c,b)."""
+    edges = list(G.edges())
+    cands = []
+    tries = 0
+    while len(cands) < k and tries < k * 8:
+        tries += 1
+        (a, b), (c, d) = random.choice(edges), random.choice(edges)
+        if len({a, b, c, d}) < 4:
+            continue
+        # swap to (a,d),(c,b) — preserves degrees
+        if G.has_edge(a, d) or G.has_edge(c, b):
+            continue
+        cands.append((a, b, c, d))
+    return cands
+
+
+def apply_swap(G: nx.Graph, swap: tuple):
+    a, b, c, d = swap
+    G.remove_edge(a, b); G.remove_edge(c, d)
+    G.add_edge(a, d); G.add_edge(c, b)
+
+
+# ── Environment ───────────────────────────────────────────────────────────────
+class SwapEnv:
+    def __init__(self, spec):
+        self.spec = spec
+        self.targets = spec.scalar_targets
+        self._cache = {}
+
+    def _forward_sweep(self, seed):
+        if seed in self._cache:
+            return self._cache[seed].copy()
+        random.seed(seed); np.random.seed(seed)
+        G = Stage1DegreeSequence(self.spec, verbose=False).run()
+        cfgmap = {Stage2Clustering: STAGE_CFG.get("stage2", {}),
+                  Stage5SpectralGap: STAGE_CFG.get("stage5", {})}
+        for StageCls in STAGE_CLASSES:
+            G = StageCls(self.spec, **cfgmap.get(StageCls, {}), verbose=False).run(G)
+        self._cache[seed] = G.copy()
+        return G
+
+    def residuals(self, G):
+        m = compute_metrics(G, KEYS)
+        return np.array([(m[k] - self.targets[k]) / TOL[k] for k in KEYS], np.float32)
+
+    def reset(self, seed):
+        self.G = self._forward_sweep(seed)
+        self.res = self.residuals(self.G)
+        return self.G, self.res
+
+
+# ── REINFORCE training ────────────────────────────────────────────────────────
+def train(n_episodes=500, n_train_seeds=12, seed0=0, lr=1e-3, gamma=0.97):
+    """One policy trained on a MIX of all 5 scenarios (residual state is scenario-agnostic)."""
+    envs = {k: SwapEnv(make_spec(p)) for k, p in SCENARIOS.items()}
+    policy = SwapPolicy().to(DEVICE)
+    opt = torch.optim.Adam(policy.parameters(), lr=lr)
+
+    seeds = [seed0 + i for i in range(n_train_seeds)]
+    logger.info(f"  Pre-building {len(SCENARIOS)}×{n_train_seeds} cached start-states ...")
+    tcache = time.time()
+    for env in envs.values():
+        for s in seeds:
+            env._forward_sweep(s)
+    logger.info(f"  Cache ready in {time.time()-tcache:.0f}s. Training {n_episodes} episodes ...")
+
+    scen_keys = list(SCENARIOS.keys())
+    history = []
+    t0 = time.time()
+    for ep in range(n_episodes):
+        sk = scen_keys[ep % len(scen_keys)]
+        env = envs[sk]
+        G, res = env.reset(seeds[(ep // len(scen_keys)) % n_train_seeds])
+        G = G.copy()
+        logps, values, rewards = [], [], []
+        n = G.number_of_nodes()
+        for _t in range(T_SWAPS):
+            cands = sample_candidates(G, K_CANDIDATES)
+            if not cands:
+                break
+            X = torch.tensor(cheap_node_features(G), device=DEVICE)
+            An = norm_adj(G, n)
+            h = policy.encode(An, X)
+            rest = torch.tensor(res, device=DEVICE)
+            ct = torch.tensor(cands, device=DEVICE).long()
+            scores = policy.score(h, ct, rest)
+            dist = torch.distributions.Categorical(logits=scores)
+            idx = dist.sample()
+            logps.append(dist.log_prob(idx))
+            values.append(policy.baseline(h, rest))
+
+            phi_before = -np.mean(np.abs(res))
+            apply_swap(G, cands[int(idx.item())])
+            res = env.residuals(G)
+            phi_after = -np.mean(np.abs(res))
+            r = (phi_after - phi_before) - STEP_COST
+            solved = bool(np.all(np.abs(res) <= 1.0))
+            if solved:
+                r += SOLVE_BONUS
+            rewards.append(r)
+            if solved:
+                break
+
+        # Returns + REINFORCE with value baseline
+        returns, G_ret = [], 0.0
+        for r in reversed(rewards):
+            G_ret = r + gamma * G_ret
+            returns.insert(0, G_ret)
+        returns = torch.tensor(returns, device=DEVICE)
+        values_t = torch.stack(values)
+        adv = returns - values_t.detach()
+        if adv.numel() > 1:
+            adv = (adv - adv.mean()) / (adv.std() + 1e-6)
+        pol_loss = -(torch.stack(logps) * adv).sum()
+        val_loss = F.smooth_l1_loss(values_t, returns)
+        loss = pol_loss + 0.5 * val_loss
+        opt.zero_grad(); loss.backward(); opt.step()
+
+        solved = bool(np.all(np.abs(res) <= 1.0))
+        history.append({"episode": ep, "scenario": sk,
+                        "ep_reward": round(float(np.sum(rewards)), 3),
+                        "steps": len(rewards), "solved": int(solved),
+                        "final_meanres": round(float(np.mean(np.abs(res))), 3)})
+        if ep % 25 == 0 or ep == n_episodes - 1:
+            recent = history[-25:]
+            sr = np.mean([h["solved"] for h in recent]) * 100
+            mr = np.mean([h["final_meanres"] for h in recent])
+            logger.info(f"  ep {ep:3d} [{sk}]  reward={np.sum(rewards):6.2f} steps={len(rewards):2d} "
+                        f"solved={solved} meanres={np.mean(np.abs(res)):.2f}  "
+                        f"| last25: solve={sr:.0f}% meanres={mr:.2f}")
+    logger.info(f"  Training done in {time.time()-t0:.0f}s")
+    return policy, envs, pd.DataFrame(history)
+
+
+def eval_policy(policy, env, spec, n_trials=30, seed0=10_000):
+    rows = []
+    for t in range(n_trials):
+        t0 = time.time()
+        G, res = env.reset(seed0 + t); G = G.copy()
+        n = G.number_of_nodes()
+        for _t in range(T_SWAPS):
+            cands = sample_candidates(G, K_CANDIDATES)
+            if not cands:
+                break
+            with torch.no_grad():
+                X = torch.tensor(cheap_node_features(G), device=DEVICE)
+                h = policy.encode(norm_adj(G, n), X)
+                scores = policy.score(h, torch.tensor(cands, device=DEVICE).long(),
+                                      torch.tensor(res, device=DEVICE))
+                idx = int(scores.argmax().item())
+            apply_swap(G, cands[idx])
+            res = env.residuals(G)
+            if np.all(np.abs(res) <= 1.0):
+                break
+        m = compute_metrics(G, KEYS)
+        rows.append({"trial": t, "elapsed": round(time.time() - t0, 2),
+                     "overall_sat": int(np.all(np.abs(res) <= 1.0)),
+                     "n_sat": int(np.sum(np.abs(res) <= 1.0)),
+                     **{f"{k[:3]}_ach": round(m[k], 4) for k in KEYS}})
+    return pd.DataFrame(rows)
+
+
+def eval_fixed(spec, n_trials=30, seed0=10_000):
+    """Baseline: fixed n_passes=5 scheduler, same capped stages, same held-out seeds."""
+    rows = []
+    for t in range(n_trials):
+        random.seed(seed0 + t); np.random.seed(seed0 + t)
+        t0 = time.time()
+        G = CHDGN(spec, n_passes=5, verbose=False, stage_configs=STAGE_CFG).generate()
+        m = compute_metrics(G, KEYS)
+        res = np.array([(m[k] - spec.scalar_targets[k]) / TOL[k] for k in KEYS])
+        rows.append({"trial": t, "elapsed": round(time.time() - t0, 2),
+                     "overall_sat": int(np.all(np.abs(res) <= 1.0)),
+                     "n_sat": int(np.sum(np.abs(res) <= 1.0)),
+                     **{f"{k[:3]}_ach": round(m[k], 4) for k in KEYS}})
+    return pd.DataFrame(rows)
+
+
+def main():
+    logger.info("=" * 70)
+    logger.info("Experiment 26: Joint Swap Policy (GNN+REINFORCE) vs Fixed n_passes=5")
+    logger.info(f"  Device={DEVICE}, N={N_NODES}, K={K_CANDIDATES}, T={T_SWAPS}, "
+                f"scenarios={list(SCENARIOS.keys())}")
+    logger.info("=" * 70)
+
+    logger.info("\n[1] Training ONE swap policy on all 5 scenarios (mixed) ...")
+    policy, _envs, hist = train()
+    hist.to_csv(RESULTS_DIR / "exp26_training_history.csv", index=False)
+
+    logger.info("\n[2] Evaluating LEARNED vs FIXED on each scenario (30 held-out trials) ...")
+    all_learned, all_fixed, summary = [], [], []
+    for sk, params in SCENARIOS.items():
+        spec = make_spec(params)
+        env = SwapEnv(spec)  # fresh env → held-out eval seeds
+        logger.info(f"\n  ── Scenario {sk} ──")
+        dl = eval_policy(policy, env, spec, n_trials=30); dl["scenario"] = sk
+        df = eval_fixed(spec, n_trials=30);               df["scenario"] = sk
+        all_learned.append(dl); all_fixed.append(df)
+        row = {
+            "scenario": sk,
+            "learned_sat": round(dl["overall_sat"].mean() * 100, 1),
+            "fixed_sat":   round(df["overall_sat"].mean() * 100, 1),
+            "learned_nsat": round(dl["n_sat"].mean(), 2),
+            "fixed_nsat":   round(df["n_sat"].mean(), 2),
+            "learned_time": round(dl["elapsed"].mean(), 1),
+            "fixed_time":   round(df["elapsed"].mean(), 1),
+        }
+        summary.append(row)
+        logger.info(f"    LEARNED sat={row['learned_sat']:.0f}% ({row['learned_time']}s, {T_SWAPS} swaps max)  "
+                    f"| FIXED sat={row['fixed_sat']:.0f}% ({row['fixed_time']}s)")
+
+    pd.concat(all_learned).to_csv(RESULTS_DIR / "exp26_eval_learned.csv", index=False)
+    pd.concat(all_fixed).to_csv(RESULTS_DIR / "exp26_eval_fixed.csv", index=False)
+    df_sum = pd.DataFrame(summary)
+    df_sum.to_csv(RESULTS_DIR / "exp26_summary.csv", index=False)
+
+    logger.info("\n" + "=" * 70)
+    logger.info("FINAL — Joint Swap Policy vs Fixed n_passes=5 (per scenario, capped stages)")
+    logger.info("=" * 70)
+    logger.info(f"  {'Scen':<5} {'LEARNED sat':>12} {'FIXED sat':>10} {'L time':>8} {'F time':>8}")
+    logger.info("  " + "─" * 48)
+    for r in summary:
+        logger.info(f"  {r['scenario']:<5} {r['learned_sat']:>11.0f}% {r['fixed_sat']:>9.0f}% "
+                    f"{r['learned_time']:>6}s {r['fixed_time']:>6}s")
+    logger.info("  " + "─" * 48)
+    L = df_sum["learned_sat"].mean(); Fx = df_sum["fixed_sat"].mean()
+    logger.info(f"  {'MEAN':<5} {L:>11.1f}% {Fx:>9.1f}%")
+    logger.info(f"\n  Learned swap policy {'BEATS' if L > Fx else 'does not beat'} fixed "
+                f"by {L-Fx:+.1f} pts (mean satisfaction over 5 scenarios).")
+    logger.info("\nDone.")
+
+
+if __name__ == "__main__":
+    main()
