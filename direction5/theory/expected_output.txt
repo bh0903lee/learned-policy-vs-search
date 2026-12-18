@@ -1,0 +1,80 @@
+##### python verify_exact_partitions_and_deltar.py
+[1] Exclusion bound on the NetworkX graph atlas, all partitions
+    first bound:  lambda2 <= (1 - Q(P) - sum_c p_c^2) / (1 - sum_c p_c^2)
+    second bound: lambda2 <= 2 (1 - Q(P))
+connected_graphs: 995
+partitions_checked: 771016
+first_bound_violations: 0
+worst_first_bound_excess: 2.220446049250313e-16
+min_first_bound_slack: -2.220446049250313e-16
+second_bound_violations: 0
+worst_second_bound_excess: -0.9100000000000001
+
+[2] Assortativity increment identity
+valid_swaps_tested: 6405
+violations: 0
+max_abs_error: 5.551115123125783e-15
+max_abs_error_vs_networkx: 3.58046925441613e-14
+
+[3] Cycle with two chords: degree spread 1, Delta r -> 1/6
+n=100, m=102, degree_spread=1, swap_is_valid_and_connected=True, sigma2_numeric=0.05536332179930881, delta_r_numeric=0.17708333333333004, delta_r_predicted=0.17708333333333062, delta_limit=0.16666666666666666, sigma2_preserved=True
+n=1000, m=1002, degree_spread=1, swap_is_valid_and_connected=True, sigma2_numeric=0.005952167521244611, delta_r_numeric=0.16767068273088132, delta_r_predicted=0.16767068273093283, delta_limit=0.16666666666666666, sigma2_preserved=True
+n=10000, m=10002, degree_spread=1, swap_is_valid_and_connected=True, sigma2_numeric=0.0005995201679516171, delta_r_numeric=0.16676670668304283, delta_r_predicted=0.16676670668278304, delta_limit=0.16666666666666666, sigma2_preserved=True
+
+[4] S ~ U(-1,1), Delta = S^2, argmax selection over K i.i.d. draws
+K: 3
+cov(S,S^2): 0
+E_random_delta: 1/3
+E_selected_delta: 2/5
+gain: 1/15
+[exit 0]
+##### python verify_bound_cnm.py
+================================================================================
+Exclusion bound with CNM modularity: λ2 ≤ 2(1−Q_CNM)
+================================================================================
+
+(a) NetworkX atlas connected graphs: n=994  violations=0  (min slack=+0.5000, mean slack=1.190)
+    max λ2=1.500, 2(1−Q_CNM) range=[1.266,2.000]
+
+(b) 17 real-world networks (network_stats.csv Q_CNM, λ2): n=17  violations=0  (min slack=+0.2715)
+    3 closest to the bound:
+           label  q_cnm   lam2  bound  slack
+        euroroad 0.8640 0.0005 0.2720 0.2715
+      netscience 0.8386 0.0030 0.3228 0.3198
+copenhagen_calls 0.8161 0.0051 0.3678 0.3627
+
+total violations: atlas=0, real=0
+[exit 0]
+##### python verify_theory.py
+[H] n=200 d=3 girth=5 seed=126 e=(31, 75) f=(0, 189) dist(e,f)=5
+[G] N=400 M=600 regular={3} connected=True girth=5
+[V1] PASS: d-regular, connected, girth >= 2r+3
+[cand] s1=((31, 231), (275, 75)) (bridge pair)   s2=((2, 46), (12, 106)) (internal pair)
+[V2] marked 1-balls: |B1|=12 |B2|=12 isomorphic=True
+[V3] bipartition cut:  G=4  after s1=2  after s2=4   (expect 4 / 2 / 4)
+[V3] bipartition h:    G=0.006667  s1=0.003333  s2=0.006667
+[V3] lambda2(norm L):  G=0.004654  s1=0.002314  s2=0.004654   ratios s1/G=0.497 s2/G=1.000
+[V3] lambda2(comb L):  G=0.013961  s1=0.006943  s2=0.013961
+[V3] APL:              G=8.3339  s1=8.8063  s2=8.3350
+[V3] PASS: cut 4->2 under s1, 4->4 under s2 (|dPhi(s1)-dPhi(s2)| = 0.002339 on lambda2)
+[V4] |score(s1)-score(s2)| over 20 random-weight scorers: max=0.000e+00
+[V4] PASS: 20 random-weight radius-1 scorers tie the two candidates
+ALL CHECKS PASSED
+[exit 0]
+##### python verify_theory.py --sweep
+[sweep] n=100: lambda2(G)/lambda2(after s1) = 1.951
+[sweep] n=200: lambda2(G)/lambda2(after s1) = 2.011
+[sweep] n=400: lambda2(G)/lambda2(after s1) = 1.963
+[exit 0]
+##### python verify_lemma_conduct.py
+Exhaustive enumeration, Petersen gadget (N=20, 2^20 subsets)
+  gadget: e=(0, 1) f=(5, 7) s1=((0, 10), (11, 1)) s2=((4, 3), (6, 8))
+  [G  (kappa=4)] h_min=0.133333 target=0.133333 argmin==copy-sides:True violations:0
+  [G  (kappa=4)] PASS
+  [G1 (kappa=2)] h_min=0.066667 target=0.066667 argmin==copy-sides:True violations:0
+  [G1 (kappa=2)] PASS
+  [G2 (kappa=4)] h_min=0.133333 target=0.133333 argmin==copy-sides:True violations:0
+  [G2 (kappa=4)] PASS
+============================================================
+conductance check: PASS
+[exit 0]

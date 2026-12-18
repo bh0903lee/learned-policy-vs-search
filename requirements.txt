@@ -1,0 +1,11 @@
+# Python 3.11 (results were produced with 3.11.9). CPU-only is sufficient.
+# Install PyTorch for CPU first, e.g.:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.3.5
+scipy==1.17.1
+pandas==3.0.0
+networkx==3.6.1   # pinned: graph records are written through networkx-3.x internals
+matplotlib==3.10.8
+scikit-learn==1.9.0
+threadpoolctl==3.8.0
+python-louvain==0.16
