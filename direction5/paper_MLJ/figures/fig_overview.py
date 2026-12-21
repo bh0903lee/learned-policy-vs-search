@@ -404,7 +404,7 @@ txt(x0 + 0.05, TY2, "the five learners")
 SY1 = CY0 - 0.05
 SY0 = SY1 - 0.34
 box(CX0, SY0, W_IN - CX0, SY1, fc="white", ec=LINE, lw=LW_BOX, z=1)
-txt(CX0 + 0.05, SY1 - 0.12, "The policy does more as a filter", weight="bold")
+txt(CX0 + 0.05, SY1 - 0.12, "Screening with two measurements", weight="bold")
 rich(CX0 + 0.05, SY1 - 0.12 - DL, [("policy-screened search: ", "bold", VERM_T),
                                    ("measuring its top 2 ", "normal", INK),
                                    ("beats", "bold", VERM_T), (" non-learned orders measuring 2", "normal", INK)])

@@ -3,7 +3,7 @@
 Code and data for the manuscript
 
 > Byounghwa Lee, Sehyeong Kang, Inho Hong. *When Can Learned Policies Replace Search? Training Budget and
-> Inference Cost in Constrained Graph Rewiring.* Submitted to *Machine Learning* (Springer), 2026.
+> Inference Cost in Constrained Graph Rewiring.* Manuscript prepared for *Machine Learning* (Springer), 2026.
 
 The task: degree-preserving double-edge swaps must bring five structural metrics of a graph (mean local clustering,
 mean shortest-path length, modularity, normalized spectral gap, degree assortativity) into tolerance bands at once.
@@ -35,7 +35,7 @@ generated. What is missing is listed under "Not included".
 | `data/results_mlj_s7.tar.xz` | inputs and outputs of the later analyses (screened search on the family and grid cells, local exact order, top-k recall, timing, grid summaries, exact sign counts); it also holds updated versions of seven files of `results_misc` and `results_mlj_s5x`, which it replaces when unpacked |
 | `data/bank_*.tar.xz` | evaluation and training target banks of the benchmark cell (seeds 0–19) and of the held-out seeds: targets, start graphs, random-generator states |
 | `data/start_graphs_eval.tar.xz`, `start_graphs_eval_n2000.tar.xz` | evaluation targets and start graphs of the other matched-protocol cells in compact form: size-by-degree grid, target families, degree sequences of real networks, oracle comparison; also the bank of the pool-feasibility study |
-| `data/start_graphs_train.tar.xz` | training targets of these cells and of the training-budget studies; start graphs are included for the base training sets and only their hashes for the additional ones |
+| `data/start_graphs_train.tar.xz` | training targets of these cells and of the training-budget studies; start graphs are included for the base training sets; the fresh-seed training banks are in `data/bank_g0bank_r_mlj_s5x_fresh.tar.xz`; for the other additional sets only hashes are given |
 
 **Target banks.** Targets are drawn from seeds. The start graphs are not reproducible from the seeds, because later stages
 of the generator use unseeded random numbers (`direction5/mlj/protocol.py`); they are therefore stored. The compact sets
@@ -44,7 +44,7 @@ states of the original bank files are omitted. Most producers of the benchmark c
 targets and other start graphs; others, such as `mlj_stage5x/fresh_run.py`, stop when the bank is missing.
 
 **Not included:** the third-party DMGG code, the generator of five table files (see below), all other per-step trajectories (for the training episode-length study `mlj_tr` the aggregates are
-included), all model checkpoints and the training examples, and the start graphs of the additional training sets.
+included), all model checkpoints and the training examples, and the start graphs of the additional training sets other than the released fresh-seed training banks. For sets without stored graphs, the target values and graph hashes do not suffice to reconstruct the exact starts.
 
 **Two protocols.** Result files named `mlj_*` belong to the matched protocol and carry the provenance described under
 "Code version and checksums". Files named `exp_d*` belong to the per-method protocol; most record the
@@ -91,7 +91,7 @@ pip install -r requirements.txt
 scripts/unpack_data.sh          # checks CHECKSUMS.sha256, then unpacks data/ into direction5/results/
 ```
 
-Everything runs on CPU. Set `OMP_NUM_THREADS=1` (and the MKL/OpenBLAS equivalents) when running many jobs in parallel;
+The table and figure regeneration steps below run on CPU with the supplied results. Repeating auxiliary experiments can require additional software or hardware: the model-generation stage of the EoH experiment used a GPU, and the ERGM analysis requires an R installation. Set `OMP_NUM_THREADS=1` (and the MKL/OpenBLAS equivalents) when running many jobs in parallel;
 the reported timings use one thread per job.
 
 ## Regenerating the paper's numbers, tables and figures
@@ -115,7 +115,7 @@ already in the archives.
 
 | from the released files | command |
 |---|---|
-| runs as it is | `PYTHONPATH=. python paper_autofill/derive_<name>.py` for `b1`, `bud20`, `constructive`, `exact_signs_s4`, `grid_span`, `gridb_frozen`, `gridb_summary`, `kstar_budget`, `local_cpu`, `pooled40`, `ppotune`, `rev2`, `screen_ctrl`, `screen_vs_search`, `sv`, `svb_sym`, `tightcurrent`, `witness` |
+| runs as it is | `PYTHONPATH=. python paper_autofill/derive_<name>.py` for `b1`, `bud20`, `constructive`, `exact_signs_s4`, `grid_span`, `gridb_frozen`, `gridb_summary`, `kstar_budget`, `local_cpu`, `pooled40`, `ppotune`, `rev2`, `screen_ctrl`, `screen_vs_search`, `sv`, `svb_sym`, `tightcurrent`, `witness`, `witness_k32` |
 | runs after its old output is removed (it refuses to overwrite) | `finalstate` (`results/mlj_s5_r_mlj_s5_finalstate.csv`), `teacher` (`..._teacher_steps.csv`), `tolscale` (`..._tolscale.csv`) |
 | needs the wrapper, because it validates bundles that list files outside the release | `python ../scripts/release_run.py paper_autofill/derive_svfresh.py`, `.../derive_top1_chance.py`, `.../derive_exact_signs_s5.py --parts sat c61 s6a s6c r10 realb c1 sv` |
 | needs files that are not in the release | `derive_tretrain.py` and the part `tr` of `derive_exact_signs_s5.py` (trajectories of the training episode-length study) |
@@ -206,6 +206,6 @@ remain under the terms of their providers.
   title  = {When Can Learned Policies Replace Search? Training Budget and Inference Cost in Constrained Graph Rewiring},
   author = {Lee, Byounghwa and Kang, Sehyeong and Hong, Inho},
   year   = {2026},
-  note   = {Under review}
+  note   = {Manuscript in preparation}
 }
 ```
