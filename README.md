@@ -20,7 +20,7 @@ generated. What is missing is listed under "Not included".
 | `direction5/*.py`, `src/chdgn/`, `poc/`, `direction0`–`direction4` | shared metric code and earlier modules that the producers import; they are part of the `CODE_VERSION` hash |
 | `direction5/paper_autofill/` | turns result files into the LaTeX macros and tables of the paper (`s4_macros.py`, `or_s4_tables.py`, `derive_*.py`) |
 | `direction5/paper_MLJ/figures/` | figure scripts (`figstyle.py` holds the shared style) |
-| `direction5/paper_MLJ/auto/` | the generated macro and table files as used in the submitted manuscript (for comparison) |
+| `direction5/paper_MLJ/auto/` | the generated macro and table files as used in the manuscript (for comparison) |
 | `direction5/theory/` | scripts that check the theoretical statements, with their expected output (`expected_output.txt`) |
 | `direction5/dmgg_native/` | settings and per-trial outcomes of the check of the released DMGG code on its own task |
 | `direction5/real_networks/` | download and preprocessing scripts for the real networks (edge lists not redistributed), the metric values of the 17 networks (`network_stats.csv`), and `survey/`: the metric values of 396 real networks used to place the tolerances, with the scripts |
@@ -38,7 +38,7 @@ generated. What is missing is listed under "Not included".
 | `data/start_graphs_train.tar.xz` | training targets of these cells and of the training-budget studies; start graphs are included for the base training sets; the fresh-seed training banks are in `data/bank_g0bank_r_mlj_s5x_fresh.tar.xz`; for the other additional sets only hashes are given |
 
 **Target banks.** Targets are drawn from seeds. The start graphs are not reproducible from the seeds, because later stages
-of the generator use unseeded random numbers (`direction5/mlj/protocol.py`); they are therefore stored. The compact sets
+of the generator use unseeded random numbers (`direction5/mlj/protocol.py`), so seeds alone cannot recover the exact start graphs; the archives include the matched evaluation starts and the training starts listed above. The compact sets
 keep the target, the graph with its neighbour order, and the hashes of the original bank entry; the random-generator
 states of the original bank files are omitted. Most producers of the benchmark cell build a missing bank anew, with the same
 targets and other start graphs; others, such as `mlj_stage5x/fresh_run.py`, stop when the bank is missing.

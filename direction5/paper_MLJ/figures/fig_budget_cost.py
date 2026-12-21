@@ -177,7 +177,7 @@ def main():
          for k, _, _ in LEARNERS]
     h2 = [Line2D([], [], color=blue, marker="o", ms=3.0, lw=S.LW, label="$W$-greedy, $K$ = 1–32"),
           Line2D([], [], color=S.METHOD["dagger_tight"][0], marker="*", mfc="white", ms=6.0, lw=0, label="policy-screened search (post hoc)"),
-          Line2D([], [], color=S.MUTED, marker="s", mfc="white", ms=S.MS, lw=0, label="open: common training budget (1×)"),
+          Line2D([], [], color=S.MUTED, marker="s", mfc="white", ms=S.MS, lw=0, label="open: baseline training budget (1×)"),
           Line2D([], [], color=S.MUTED, marker="s", ms=S.MS, lw=0, label="filled: more training (a: largest arm)")]
     fig.legend(handles=h, loc="lower left", bbox_to_anchor=(0.075, 0.115), ncol=5, fontsize=S.FS_X,
                columnspacing=1.3, handlelength=1.6)
