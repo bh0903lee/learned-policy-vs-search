@@ -49,7 +49,7 @@ def rows_a():
         for _, r in rob[rob.view == view].iterrows():
             out.append((lab(str(r["cell"])), (r["mean"], r["bonf_lo"], r["bonf_hi"], True, False)))
     gb = csv("mlj_s5_r_mlj_s5_gridb_analysis_contrasts.csv")
-    out.append(("Size-by-degree grid", None))
+    out.append(("Grid, retrained per cell", None))
     for c in ("N200_k4", "N200_k8", "N200_k10", "N400_k6", "N800_k6"):
         r = row(gb, "id", f"{c}_D4_minus_wgreedy_K6")
         n, k = c[1:].split("_k")
@@ -67,7 +67,7 @@ def rows_b():
     rb = csv("mlj_s5_r_mlj_s5_realb_analysis_decisions.csv")
     rb = rb[(rb.learner == "transfer_bench_D4") & (rb.reference == "wgreedy_K6")]
     nf = rb[rb.floor == 0]
-    out.append(("Real networks", None))
+    out.append(("Real networks, frozen", None))
     for _, r in nf.iterrows():
         out.append((f"{NET[r['network']]}, {r['start']}" + ("." if r['start'] == "deg" else ""),
                     (r["mean"], r["bonf_lo"], r["bonf_hi"], True, False)))
@@ -121,7 +121,7 @@ def main():
     h = [Line2D([], [], color=COL, marker="o", ms=S.MS, lw=S.LW, label="Bonferroni-adjusted interval"),
          Line2D([], [], color=COL, marker="o", mfc="white", ms=S.MS, lw=S.LW, label="nominal 95% interval"),
          Line2D([], [], color=S.GREY, marker="s", ms=S.MS, lw=S.LW, label="floor cell")]
-    b.text(0.03, 0.012, f"{nfloor} floor cells\nnot drawn", transform=b.transAxes, ha="left", va="bottom",
+    b.text(0.03, 0.012, f"{nfloor} cells below\n5% not drawn", transform=b.transAxes, ha="left", va="bottom",
            fontsize=S.FS_X, color=S.GREY)
     fig.legend(handles=h, loc="lower center", bbox_to_anchor=(0.5, -0.01), ncol=3, fontsize=S.FS_X)
     print(f"real-network floor cells: {nfloor} of {ncell}")

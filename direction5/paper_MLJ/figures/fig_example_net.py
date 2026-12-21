@@ -169,42 +169,41 @@ def main():
     W0 = float(tg[tg.step == 0].iloc[0].W)
     n = G0.number_of_nodes()
     pos = nx.spring_layout(G0, seed=7, iterations=300)
-    xy = np.array(list(pos.values())); c = xy.mean(0); sc = np.abs(xy - c).max()
-    pos = {v: tuple((np.array(p) - c) / sc) for v, p in pos.items()}
+    xy = np.array(list(pos.values())); xy = xy - xy.mean(0)
+    _, _, vt = np.linalg.svd(xy, full_matrices=False)
+    xy = xy @ vt.T
+    xy = xy / np.abs(xy).max(0)
+    pos = {v: tuple(p) for v, p in zip(pos.keys(), xy)}
 
-    fig = plt.figure(figsize=(5.1, 3.75))
-    gs = fig.add_gridspec(2, 3, height_ratios=[2.15, 1.15], hspace=0.42, wspace=0.10,
-                          left=0.03, right=0.98, top=0.95, bottom=0.11)
-    axa, axb, axc = (fig.add_subplot(gs[0, i]) for i in range(3))
-    draw_net(axa, G0, pos, None, r"$\bf{a}$  start graph $G_0$")
-    cg, ag = draw_net(axb, G0, pos, Gg, r"$\bf{b}$  $W$-greedy, $K{=}6$", ig["first_swap"], BLUE)
-    cd, ad = draw_net(axc, G0, pos, Gd, r"$\bf{c}$  tight DAgger, D4", idg["first_swap"], VERM)
-    for ax, info in ((axb, ig), (axc, idg)):
-        ax.text(0.0, -1.16, f"$W\\leq{U_BAND:g}$ first at step {info['step']}",
-                ha="center", va="top", fontsize=8, color=MUTED)
-    leg = [Line2D([0], [0], color=INK, lw=0.8, ls=(0, (2.2, 1.2)), label="removed edge"),
-           Line2D([0], [0], color=ADD, lw=1.0, label="added edge"),
+    fig = plt.figure(figsize=(5.1, 1.72))
+    gs = fig.add_gridspec(1, 3, width_ratios=[1, 1, 1.45], wspace=0.08,
+                          left=0.01, right=0.985, top=0.88, bottom=0.22)
+    axb, axc = (fig.add_subplot(gs[0, i]) for i in range(2))
+    cg, ag = draw_net(axb, G0, pos, Gg, r"$\bf{a}$  $W$-greedy, $K{=}6$", ig["first_swap"], BLUE)
+    cd, ad = draw_net(axc, G0, pos, Gd, r"$\bf{b}$  tight DAgger, D4", idg["first_swap"], VERM)
+    for ax, info, col, lab in ((axb, ig, BLUE, "$W$-greedy"), (axc, idg, VERM, "tight DAgger")):
+        ax.set_aspect("auto")
+        ax.text(0.0, -1.13, f"{lab}, step {info['step']}", ha="center", va="top", fontsize=8, color=col)
+    leg = [Line2D([0], [0], color=INK, lw=0.8, ls=(0, (2.2, 1.2)), label="removed"),
+           Line2D([0], [0], color=ADD, lw=1.0, label="added"),
            Line2D([0], [0], marker="o", ls="none", mfc="none", mec=MUTED, ms=4, mew=0.8, label="first swap")]
-    axa.legend(handles=leg, loc="upper left", bbox_to_anchor=(-0.02, 0.0), frameon=False, fontsize=8,
-               handlelength=1.5, handletextpad=0.4, borderaxespad=0, ncol=2, columnspacing=0.7, labelspacing=0.3)
+    fig.legend(handles=leg, loc="lower left", bbox_to_anchor=(0.08, 0.0), frameon=False, fontsize=8,
+               handlelength=1.5, handletextpad=0.4, borderaxespad=0, ncol=3, columnspacing=1.0)
 
-    draw_swap(fig.add_subplot(gs[1, 0]))
-
-    axe = fig.add_subplot(gs[1, 1:])
-    _p = axe.get_position(); axe.set_position([_p.x0 + 0.04, _p.y0, _p.width - 0.04, _p.height])
-    for info, col, lab in ((ig, BLUE, r"$W$-greedy, $K{=}6$"), (idg, VERM, "tight DAgger, D4")):
+    axe = fig.add_subplot(gs[0, 2])
+    _p = axe.get_position(); axe.set_position([_p.x0 + 0.075, _p.y0, _p.width - 0.075, _p.height])
+    for info, col, lab in ((ig, BLUE, r"$W$-greedy"), (idg, VERM, "tight DAgger")):
         axe.plot(info["steps"], info["W"], color=col, lw=0.9, label=lab, zorder=3)
-        axe.scatter([info["step"]], [info["W"][info["steps"] == info["step"]][0]], s=16, color=col, zorder=4)
+        axe.scatter([info["step"]], [info["W"][info["steps"] == info["step"]][0]], s=14, color=col, zorder=4)
     axe.axhline(U_BAND, color=INK, lw=0.6, ls=":", zorder=2)
-    axe.text(0.5, U_BAND * 0.86, f"$u={U_BAND:g}$", va="top", fontsize=8)
+    axe.text(59.5, U_BAND * 0.86, f"$u={U_BAND:g}$", va="top", ha="right", fontsize=8)
     axe.set_yscale("log"); axe.set_xlim(0, max(ig["T"], idg["T"])); axe.set_ylim(0.03, 2.0)
     axe.set_yticks([0.03, 0.1, 0.3, 1, 2]); axe.set_yticklabels(["0.03", "0.1", "0.3", "1", "2"])
     axe.minorticks_off()
-    axe.set_xlabel("step", fontsize=8, labelpad=1); axe.set_ylabel("$W$", fontsize=8)
+    axe.set_xlabel("step", fontsize=8, labelpad=1); axe.set_ylabel("$W$", fontsize=8, labelpad=1)
     axe.tick_params(width=0.8, length=2.5, labelsize=8, top=False, right=False)
-    axe.legend(loc="upper right", frameon=False, fontsize=8)
-    axe.set_title(r"$\bf{e}$  worst-scaled residual $W$ along each episode (dot: first $W\leq u$)",
-                  fontsize=8, loc="left", pad=2)
+    axe.legend(loc="upper right", frameon=False, fontsize=8, handlelength=1.2, borderaxespad=0.1)
+    axe.set_title(r"$\bf{c}$  first $W\leq u$", fontsize=8, loc="left", pad=2)
     import re
     import figstyle
     for ax in fig.axes:

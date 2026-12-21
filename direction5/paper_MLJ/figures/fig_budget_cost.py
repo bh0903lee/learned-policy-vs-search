@@ -48,9 +48,9 @@ def main():
     calls["value_PE"], calls["ppo"] = calls["S4"], calls["S0"]
     calls["dagger_tight"] = calls.get("dagger_tight", calls["S0"]); calls["bc_tight"] = calls.get("bc_tight", calls["S0"])
 
-    fig, (a, b, c) = plt.subplots(1, 3, figsize=(S.W_FULL, 3.05), sharey=True,
+    fig, (a, b, c) = plt.subplots(1, 3, figsize=(S.W_FULL, 3.25), sharey=True,
                                   gridspec_kw=dict(width_ratios=[1.35, 1.35, 0.72], left=0.09, right=0.875,
-                                                   top=0.94, bottom=0.335, wspace=0.10))
+                                                   top=0.945, bottom=0.40, wspace=0.10))
     blue = S.METHOD["wgreedy"][0]
 
     wg = sorted((int(re.match(r"wgreedy(\d+)$", k).group(1)), k) for k in fr if re.match(r"wgreedy\d+$", k))
@@ -176,10 +176,12 @@ def main():
     h = [Line2D([], [], color=S.METHOD[k][0], marker=S.METHOD[k][1], ms=S.MS, lw=S.LW, label=S.METHOD[k][2])
          for k, _, _ in LEARNERS]
     h2 = [Line2D([], [], color=blue, marker="o", ms=3.0, lw=S.LW, label="$W$-greedy, $K$ = 1–32"),
+          Line2D([], [], color=blue, ls=(0, (4, 2)), lw=0.8, label="$K$ = 6, stopped at a call limit"),
+          Line2D([], [], color=blue, ls=(0, (1.2, 1.4)), lw=0.8, label="$K$ = 8, stopped at a call limit"),
           Line2D([], [], color=S.METHOD["dagger_tight"][0], marker="*", mfc="white", ms=6.0, lw=0, label="policy-screened search (post hoc)"),
           Line2D([], [], color=S.MUTED, marker="s", mfc="white", ms=S.MS, lw=0, label="open: baseline training budget (1×)"),
           Line2D([], [], color=S.MUTED, marker="s", ms=S.MS, lw=0, label="filled: more training (a: largest arm)")]
-    fig.legend(handles=h, loc="lower left", bbox_to_anchor=(0.075, 0.115), ncol=5, fontsize=S.FS_X,
+    fig.legend(handles=h, loc="lower left", bbox_to_anchor=(0.075, 0.165), ncol=5, fontsize=S.FS_X,
                columnspacing=1.3, handlelength=1.6)
     fig.legend(handles=h2, loc="lower left", bbox_to_anchor=(0.075, 0.0), ncol=2, fontsize=S.FS_X,
                columnspacing=2.0, handlelength=1.8)
