@@ -119,7 +119,7 @@ def main():
                    ("$u$ = 0.3", VN, "random", u13("u0.3", VN, "random", "value-random(niche)"))]),
         ("search", [("$u$ = 0.4", "greedy", "random", u13("u0.4", "greedy", "random", "greedy-random")),
                     ("$u$ = 0.4", "beam", "greedy", u13("u0.4", "beam", "greedy", "beam-greedy"))]),
-        ("value$_{\\mathrm{PE}}$", [("$u$ = 0.4", VF, VN, u13("u0.4", VF, VN, "valuePE-value")),
+        ("value$_{\\mathrm{PE}}$", [("vs value", VF, VN, u13("u0.4", VF, VN, "valuePE-value")),
                                     ("$N$ = 800", VF, "random", pair(dn, "u0.4", VF, "random", n800)),
                                     ("mixed", VF, "random", pair(dmix, "u0.4", VF, "random",
                                                                  row("d5_19", "N200_mix3feas:u0.4", "value-random(niche)")))]),

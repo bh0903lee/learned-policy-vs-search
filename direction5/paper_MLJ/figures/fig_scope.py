@@ -218,7 +218,7 @@ def main():
     xsb, spansb, xlimb = layout(gb, extra=3.1)
     heads += draw((axb,), gb, xsb, spansb, xlimb, head_shift={"Networks, deg.": 1.2})
     axb.set_yticks([0, 50, 100])
-    note = axb.text(1.0, 0.5, f"{nfloor} floor\ncells\nnot drawn", transform=offset_copy(axb.transAxes, fig=fig, x=-3, units="points"),
+    note = axb.text(1.0, 0.5, f"{nfloor} cells\nbelow 5%\nnot drawn", transform=offset_copy(axb.transAxes, fig=fig, x=-3, units="points"),
                     ha="right", va="center", fontsize=FS_T, color=S.GREY, linespacing=1.1)
     for ax in (axu, axl, axb):
         ax.tick_params(axis="y", pad=2)

@@ -377,7 +377,7 @@ ref(x0 + 0.07, x0 + CW - 0.06, PY)
 mark(x0 + 0.22, PY, "aug")
 mark(x0 + 0.42, PY, "aug")
 txt(x0 + CW - 0.06, PY - 0.13, "$W$-greedy $K=6$", color=BLUE_T, ha="right")
-txt(x0 + 0.05, TY1, "at 4× and 16×, with")
+txt(x0 + 0.05, TY1, "S4 4×, value$_{\\mathrm{PE}}$ 16×:")
 rich(x0 + 0.05, TY2, [("421 calls: ", "normal", INK), ("none saved", "bold", GREEN_T)])
 
 x0 = card(2, "The lead depends", "on the pool")
