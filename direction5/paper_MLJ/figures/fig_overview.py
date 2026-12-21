@@ -266,8 +266,8 @@ title(0.04, Y1 - 0.12, "c", "")
 CT = Y1 - 0.27
 CH = 1.36
 CB = CT - CH
-XM0, XM1 = 0.06, 1.40
-XI0, XI1 = 1.45, 3.02
+XM0, XM1 = 0.06, 1.43
+XI0, XI1 = 1.48, 3.02
 XB0, XB1 = 3.07, 4.06
 XP0, XP1 = 4.11, W_IN - 0.04
 
@@ -277,7 +277,7 @@ pills = ["underlying residual $W$", "count if measured", "candidate-generation r
          "connectivity rule", "oracle", "start graph"]
 for k, s in enumerate(pills):
     y = CT - 0.34 - k * 0.172
-    box(XM0 + 0.03, y - 0.07, XM1 - 0.03, y + 0.07, fc=BLUE_L, ec="none", r=0.06, z=2)
+    box(XM0 + 0.02, y - 0.07, XM1 - 0.02, y + 0.07, fc=BLUE_L, ec="none", r=0.06, z=2)
     txt((XM0 + XM1) / 2, y, s, ha="center")
 
 for x0, x1 in ((XI0, XI1), (XB0, XB1), (XP0, XP1)):
@@ -296,8 +296,8 @@ for k in range(5):
     xb = x0 + 0.08 + k * (BW + BG)
     ax.add_patch(Rectangle((xb, CT - 0.58), BW, 0.03 + k * 0.035, fc=col, ec="none", zorder=3))
     txt(xb + BW / 2, CT - 0.665, f"S{k}", color=MUTED, ha="center")
-txt(x0 + 0.08 + BW / 2, CT - 0.48, "none", color=VERM_T, ha="center", weight="bold")
-txt(x0 + 0.08 + 5 * (BW + BG) - 0.02, CT - 0.48, "all 5", color=GREEN_T, weight="bold")
+txt(x0 + 0.08 + BW / 2, CT - 0.462, "none", color=VERM_T, ha="center", weight="bold")
+txt(x0 + 0.08 + 5 * (BW + BG) - 0.02, CT - 0.462, "all 5", color=GREEN_T, weight="bold")
 ax.plot([x0 + 0.06, XI1 - 0.06], [CT - 0.755] * 2, color=FAINT, lw=0.5)
 txt(x0 + 0.06, CT - 0.85, "candidate-oracle-free:", color=VERM_T)
 txt(x0 + 0.06, CT - 0.85 - 0.137, "tight DAgger, tight BC, PPO", color=VERM_T)
@@ -393,11 +393,11 @@ x0 = card(3, "Stronger search", "stays ahead")
 for y, ls, lab in ((PY + 0.095, (0, (1, 1.2)), "beam"), (PY - 0.025, (0, (3, 1.6)), "$K\\geq 12$")):
     ref(x0 + 0.07, x0 + 0.66, y, lw=0.8, ls=ls)
     txt(x0 + 0.70, y, lab, color=BLUE_T)
-box(x0 + 0.07, PY - 0.25, x0 + 0.66, PY - 0.08, fc="#F1F1F1", ec="none", r=0.02, z=2)
-for k, (kind, y) in enumerate((("free", PY - 0.13), ("free_o", PY - 0.20), ("aug", PY - 0.17), ("free", PY - 0.21),
-                               ("aug", PY - 0.14))):
+box(x0 + 0.07, PY - 0.232, x0 + 0.66, PY - 0.072, fc="#F1F1F1", ec="none", r=0.02, z=2)
+for k, (kind, y) in enumerate((("free", PY - 0.115), ("free_o", PY - 0.180), ("aug", PY - 0.150), ("free", PY - 0.188),
+                               ("aug", PY - 0.122))):
     mark(x0 + 0.14 + k * 0.115, y, kind)
-txt(x0 + 0.70, PY - 0.165, "all five", color=MUTED)
+txt(x0 + 0.70, PY - 0.152, "all five", color=MUTED)
 txt(x0 + 0.05, TY1, "more calls; ahead of")
 txt(x0 + 0.05, TY2, "the five learners")
 

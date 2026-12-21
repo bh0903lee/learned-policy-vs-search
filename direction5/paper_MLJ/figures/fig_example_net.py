@@ -196,7 +196,7 @@ def main():
         axe.plot(info["steps"], info["W"], color=col, lw=0.9, label=lab, zorder=3)
         axe.scatter([info["step"]], [info["W"][info["steps"] == info["step"]][0]], s=14, color=col, zorder=4)
     axe.axhline(U_BAND, color=INK, lw=0.6, ls=":", zorder=2)
-    axe.text(59.5, U_BAND * 0.86, f"$u={U_BAND:g}$", va="top", ha="right", fontsize=8)
+    axe.text(58.3, U_BAND * 0.86, f"$u={U_BAND:g}$", va="top", ha="right", fontsize=8)
     axe.set_yscale("log"); axe.set_xlim(0, max(ig["T"], idg["T"])); axe.set_ylim(0.03, 2.0)
     axe.set_yticks([0.03, 0.1, 0.3, 1, 2]); axe.set_yticklabels(["0.03", "0.1", "0.3", "1", "2"])
     axe.minorticks_off()

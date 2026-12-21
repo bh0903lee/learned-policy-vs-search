@@ -45,7 +45,9 @@ def quadrant():
         ax.annotate("", xy=(d[n][0] * 1.03, d[n][1]), xytext=(245, yl),
                     arrowprops=dict(arrowstyle="-", color=S.LINE, lw=0.5, shrinkA=1, shrinkB=2), zorder=2)
         ax.text(250, yl, name.get(n, n), fontsize=S.FS_X, va="center")
-    for n, off, ha in (("random", (0, 5), "center"), ("greedy", (-4, 4), "right"), ("beam", (0, -9), "center"),
+    ax.annotate("random", d["random"], xytext=(-12, 13), textcoords="offset points", fontsize=S.FS_X, ha="left",
+                arrowprops=dict(arrowstyle="-", color=S.LINE, lw=0.5, shrinkA=0.5, shrinkB=3), zorder=2)
+    for n, off, ha in (("greedy", (-4, 4), "right"), ("beam", (0, -9), "center"),
                        ("value", (-5, -7), "right"), ("value$_{\\mathrm{PE}}$", (5, 2), "left")):
         ax.annotate(n, d[n], xytext=off, textcoords="offset points", fontsize=S.FS_X, ha=ha)
     ax.set_xscale("log"); ax.set_xlim(110, 5200); ax.set_ylim(0, 95)
@@ -116,7 +118,7 @@ def heatmap():
     cmap = LinearSegmentedColormap.from_list("div", [S.BLUE, "#FFFFFF", S.VERM])
     norm = TwoSlopeNorm(vcenter=0.0, vmin=min(-2.0, Z.min()), vmax=max(2.0, Z.max()))
     fig = plt.figure(figsize=(S.W_FULL, 3.9))
-    ax = fig.add_axes([0.215, 0.105, 0.665, 0.88]); cax = fig.add_axes([0.895, 0.25, 0.018, 0.59])
+    ax = fig.add_axes([0.172, 0.105, 0.716, 0.88]); cax = fig.add_axes([0.900, 0.25, 0.018, 0.59])
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(True)
     im = ax.imshow(Z, cmap=cmap, norm=norm, aspect="auto", interpolation="nearest")
@@ -127,7 +129,7 @@ def heatmap():
         for j in range(Z.shape[1]):
             v = Z[i, j]
             ax.text(j, i, (f"{v:+.1f}" if abs(v) >= 0.05 else "0.0").replace("-", "−"), ha="center", va="center",
-                    fontsize=S.FS_X, color="white" if abs(norm(v) - 0.5) * 2 > 0.62 else S.INK)
+                    fontsize=7.5, color="white" if abs(norm(v) - 0.5) * 2 > 0.62 else S.INK)
     ax.set_xticks(range(12)); ax.set_xticklabels([f"{x:g}" if x < 1 else "1.0" for x in BV])
     ax.set_yticks(range(len(rows))); ax.set_yticklabels([lab for _, lab in rows])
     ax.tick_params(length=0)
@@ -161,8 +163,8 @@ def metric_count():
         b1, b0 = np.polyfit(s.gap, s.niche, 1); xs = np.array([s.gap.min(), s.gap.max()])
         b.plot(xs, b1 * xs + b0, color=col, lw=0.8, alpha=0.6, zorder=2)
         r = np.corrcoef(s.gap, s.niche)[0, 1]
-        b.annotate(f"corr {r:+.2f}".replace("-", "−"), xy=(xs[1], b1 * xs[1] + b0), xytext=(-2, 5 if hr else -9),
-                   textcoords="offset points", fontsize=S.FS_X, color=col, ha="right")
+        b.text(48, 15.3 if hr else 11.6, f"corr {r:+.2f}".replace("-", "−"), fontsize=S.FS_X, color=col,
+               ha="right", va="center")
     b.set_xlim(-2, 76); b.set_xlabel("Greedy − random gap (pp)")
     S.panel(b, "b", "by gap, $u$=0.3")
 

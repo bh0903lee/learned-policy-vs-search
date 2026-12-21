@@ -51,34 +51,63 @@ def main():
     S.use()
     rows = values()
     ch = pd.read_csv(CHANCE).set_index("id").loc["B4_random_top1", "estimate"]
-    ys, y = [], 0.0
-    heads = []
+    GAP, PAD = 0.8, 0.7
+    xs, spans, x = [], [], PAD
     for grp, *_ in rows:
         if grp:
-            y += 0.5 if ys else 0.0
-            heads.append((y, grp)); y += 1
-        ys.append(y); y += 1
-    fig, (a, b) = plt.subplots(1, 2, figsize=(S.W_FULL, 0.15 * y + 0.7), sharey=True,
-                               gridspec_kw=dict(left=0.215, right=0.985, top=0.94, bottom=0.13, wspace=0.08))
-    for ax, met, chance, xlim in ((a, "pair_acc", 50.0, (45, 90)), (b, "top1", ch, (0, 60))):
-        ax.axvline(chance, **S.ZERO)
-        for yy, (grp, lab, col, mk, fill, v) in zip(ys, rows):
+            if xs:
+                spans[-1][2] = x
+                x += GAP
+            spans.append([grp, x, None])
+        xs.append(x + 0.5); x += 1.0
+    spans[-1][2] = x
+    xlim = (0.0, x + PAD)
+    W = S.W_FULL
+    left, right, tick_zone, ph, gap, top = 40.0, 3.0, 33.0, 52.0, 13.0, 13.0
+    Hp = tick_zone + 2 * ph + gap + top
+    H = Hp / 72.0
+    fig = plt.figure(figsize=(W, H))
+    fx = lambda v: v / (W * 72.0)
+    fy = lambda v: v / Hp
+    b = fig.add_axes([fx(left), fy(tick_zone), 1 - fx(left + right), fy(ph)])
+    a = fig.add_axes([fx(left), fy(tick_zone + ph + gap), 1 - fx(left + right), fy(ph)], sharex=b)
+    for ax, met, chance, ylim, yt, lab in ((a, "pair_acc", 50.0, (44, 90), [50, 60, 70, 80, 90], "random order"),
+                                           (b, "top1", ch, (10, 54), [20, 30, 40, 50], "random choice")):
+        ax.axhline(chance, **S.ZERO)
+        for xx, (grp, lab_, col, mk, fill, v) in zip(xs, rows):
             m, lo, hi = v[met]
-            ax.errorbar([m], [yy], xerr=[[m - lo], [hi - m]], fmt=mk, ms=S.MS, color=col, mfc=col if fill else "white",
+            ax.errorbar([xx], [m], yerr=[[m - lo], [hi - m]], fmt=mk, ms=S.MS, color=col, mfc=col if fill else "white",
                         mec=col, mew=0.9, elinewidth=S.LW_THIN, capsize=1.5, zorder=3)
-            print(f"{met:8s} {lab:22s} {m:6.1f} [{lo:6.1f}, {hi:6.1f}]")
-        ax.set_xlim(*xlim)
-        ax.tick_params(axis="y", length=0)
-    a.set_xlabel("Pairwise accuracy (%)"); b.set_xlabel("Top-1 agreement (%)")
-    a.set_yticks(ys); a.set_yticklabels([r[1] for r in rows]); a.set_ylim(y - 0.5, -0.7)
-    from matplotlib.transforms import blended_transform_factory
-    trh = blended_transform_factory(fig.transFigure, a.transData)
-    for yh, lab in heads:
-        a.text(0.01, yh, lab, transform=trh, ha="left", va="center", fontsize=S.FS, fontweight="bold")
-    a.text(50.8, 0.0, "random order", fontsize=S.FS_X, color=S.MUTED, ha="left", va="center")
-    b.text(ch + 1.0, 0.0, "random choice", fontsize=S.FS_X, color=S.MUTED, ha="left", va="center")
-    a.set_xticks([50, 60, 70, 80, 90]); b.set_xticks([0, 20, 40, 60])
-    S.panel(a, "a"); S.panel(b, "b")
+            print(f"{met:8s} {lab_:22s} {m:6.1f} [{lo:6.1f}, {hi:6.1f}]")
+        for (_, _, x1), (_, x0, _) in zip(spans[:-1], spans[1:]):
+            ax.axvline(0.5 * (x1 + x0), color=S.FAINT, lw=0.7, zorder=1)
+        ax.set_ylim(*ylim); ax.set_yticks(yt)
+        ax.tick_params(axis="y", pad=2)
+        from matplotlib.transforms import offset_copy
+        ax.text(xlim[1], chance, lab, transform=offset_copy(ax.transData, fig=fig, x=-3, y=1.5, units="points"),
+                fontsize=S.FS_X, color=S.MUTED, ha="right", va="bottom")
+    a.set_xlim(*xlim)
+    a.tick_params(axis="x", labelbottom=False)
+    b.set_xticks(xs)
+    b.set_xticklabels([r[1] for r in rows], rotation=30, ha="right", rotation_mode="anchor")
+    b.tick_params(axis="x", pad=1.5)
+    a.set_ylabel("Pairwise\naccuracy (%)", labelpad=2, linespacing=1.05)
+    b.set_ylabel("Top-1\nagreement (%)", labelpad=2, linespacing=1.05)
+    fig.align_ylabels([a, b])
+    from matplotlib.transforms import blended_transform_factory, offset_copy
+    trh = offset_copy(blended_transform_factory(a.transData, a.transAxes), fig=fig, y=3.5, units="points")
+    heads = [a.text(0.5 * (x0 + x1), 1.0, grp, transform=trh, ha="center", va="bottom", fontsize=S.FS)
+             for grp, x0, x1 in spans]
+    pa = fig.text(fx(1.5), fy(tick_zone + 2 * ph + gap + 3.5), "a", fontsize=S.FS_PANEL, fontweight="bold", ha="left", va="bottom")
+    pb = fig.text(fx(1.5), fy(tick_zone + ph + 3.5), "b", fontsize=S.FS_PANEL, fontweight="bold", ha="left", va="bottom")
+    fig.canvas.draw()
+    rr = fig.canvas.get_renderer()
+    tx = heads + [pa, pb, a.yaxis.label, b.yaxis.label]
+    bb = [(t.get_text(), t.get_window_extent(rr)) for t in tx]
+    for i in range(len(bb)):
+        for j in range(i + 1, len(bb)):
+            assert not bb[i][1].overlaps(bb[j][1]), ("text overlap", bb[i][0], bb[j][0])
+    print(f"figsize {W:.2f} x {H:.2f} in (height/width {H / W:.3f})")
     S.save(fig, "fig_ranking")
 
 
