@@ -73,7 +73,7 @@ def groups_a():
          sig(-fd["ci_hi"], -fd["ci_lo"], False), False),
         ("$\\varepsilon\\propto\\sigma$ retr.", lev(la, "wgreedy_K6"), lev(la, "dagger_tight_D4"),
          sig(sa["t_lo"], sa["t_hi"], False), False),
-        ("unif. pool", lev(lc, "wgreedy_K6"), lev(lc, "dagger_tight_D4"), sig(sc["t_lo"], sc["t_hi"], False), False)])]
+        ("unif. pool retr.", lev(lc, "wgreedy_K6"), lev(lc, "dagger_tight_D4"), sig(sc["t_lo"], sc["t_hi"], False), False)])]
     rob = csv("mlj_s5x_r_mlj_s5x_rob_analysis_decisions.csv")
     rl = csv("mlj_s5x_r_mlj_s5x_rob_analysis_levels.csv"); rl["cell"] = rl["cell"].astype(str)
     for view, head, lab in (("profile", "Tolerance profile", lambda c: PROFILE[c]),
