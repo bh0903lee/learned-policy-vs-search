@@ -596,7 +596,7 @@ def t_rean():
         ('target--band pairs', lambda r: r['n_targets']), (r'satisfied by $G_0$', lambda r: r['n_presat']),
         (r'share (\%)', lambda r: f1(r['pooled_share_pct'])))]
     write('r1_presat', tab('l' + 'r' * 12 + '@{\\quad}r', r'$u$ & ' + ' & '.join(r['band'][1:] for r in pb[:-1]) + ' & ' +
-                           stk('twelve-band', 'mean'), body))
+                           stk('all 12', 'bands'), body))
     c1 = by(rows(P4 + 'rean_r1_contrasts.csv'), 'contrast', 'population')
     order = ['wgreedy_k6_minus_value_pe', 'wgreedy_k6_minus_dagger_tight', 'dagger_tight_minus_random',
              'bc_tight_minus_random', 'value_pe_minus_random']

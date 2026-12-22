@@ -404,10 +404,19 @@ txt(x0 + 0.05, TY2, "the five learners")
 SY1 = CY0 - 0.05
 SY0 = SY1 - 0.34
 box(CX0, SY0, W_IN - CX0, SY1, fc="white", ec=LINE, lw=LW_BOX, z=1)
-txt(CX0 + 0.05, SY1 - 0.12, "Screening with two measurements", weight="bold")
-rich(CX0 + 0.05, SY1 - 0.12 - DL, [("policy-screened search: ", "bold", VERM_T),
-                                   ("measuring its top 2 ", "normal", INK),
-                                   ("beats", "bold", VERM_T), (" non-learned orders measuring 2", "normal", INK)])
+def _sfv(key):
+    import os, re
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "auto", "auto_s4.tex")
+    m = re.search(r"sfv@" + re.escape(key) + r"\\endcsname\{([^}]*)\}", open(f).read())
+    return m.group(1)
+
+
+G2 = _sfv("rev2x:E5/contrast/pooled40/local_k2-learned_k2:am")
+G4 = _sfv("rev2x:E5/contrast/pooled40/local_k4-learned_k4:am")
+txt(CX0 + 0.05, SY1 - 0.12, "Screening with k measurements", weight="bold")
+rich(CX0 + 0.05, SY1 - 0.12 - DL, [("learned order over local-metric order: ", "normal", INK),
+                                   (f"+{G2} pp at k = 2, +{G4} pp at k = 4", "bold", VERM_T),
+                                   ("; at k = 4 both beat K = 12", "normal", INK)])
 FX = 2.30
 FY = SY1 - 0.12
 for k in range(16):
@@ -416,7 +425,7 @@ ax.add_patch(plt.Polygon([(FX + 0.44, FY + 0.05), (FX + 0.64, FY + 0.02), (FX + 
                           (FX + 0.44, FY - 0.05)], closed=True, fc=VERM_L, ec=VERM, lw=0.5, zorder=3))
 for k in range(2):
     ax.add_patch(Circle((FX + 0.70 + k * 0.045, FY), 0.013, fc=BLUE, ec="none", zorder=3))
-xe = rich(FX + 0.80, FY, [("2 measured", "normal", BLUE_T)])
+xe = rich(FX + 0.80, FY, [("top k measured", "normal", BLUE_T)])
 arrow(xe + 0.05, FY, xe + 0.20, FY, color=INK, lw=0.6, ms=4)
 txt(xe + 0.24, FY, "best applied", color=MUTED)
 
