@@ -101,10 +101,11 @@ From `direction5/` after unpacking the data:
 ```bash
 python paper_autofill/s4_macros.py        # -> paper_MLJ/auto/auto_s4.tex (+ auto_s4_keys.csv: source file and row of every number)
 python paper_autofill/or_s4_tables.py     # -> paper_MLJ/auto/or_s4_*.tex (tables of Online Resource 1)
+python paper_autofill/derive_rank_narrowing.py  # -> paper_MLJ/auto/auto_narrow.tex (change of the learned-order gain from k=2 to k=4)
 cd paper_MLJ/figures && for f in fig_*.py; do python "$f"; done
 ```
 
-`auto_s4_keys.csv` maps every macro to the result file and row it was read from. The files in
+`auto_s4_keys.csv` maps every macro to the result file and row it was read from. A row number counts the header as row 1; row 0 marks a value derived from several rows of the named file (a count, mean or sum) or read from a JSON file. The files in
 `direction5/paper_MLJ/auto/` of this repository are the ones used in the manuscript, so the regenerated files can be
 compared byte for byte. Exceptions: `auto_macros.tex`, `auto_flags.tex`, `auto_grid_tight.tex`, `auto_grid_witness.tex`,
 `auto_poolfeas.tex` and `auto_netfig.tex` are released as generated files; the first five without their generator, which

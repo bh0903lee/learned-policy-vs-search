@@ -374,14 +374,14 @@ def t_lab():
         body.append(f'{nm} & \\multicolumn{{5}}{{c}}{{{vals.pop()}}}')
     body.append(r'\midrule')
     body.append(r'labels at the clip ($\ge3$; \%) & ' + ' & '.join(pct(statistics.mean(sat[d])) for d in deps))
-    write('lab_levels', tab('lrrrrr', r'Head & depth 0 & depth 1 & depth 2 & depth 3 & depth 0, $T{=}60$ states', body))
+    write('lab_levels', tab('lrrrrr', r'Head & depth 0 & depth 1 & depth 2 & depth 3 & depth 0, extended collection', body))
     ct = by(rows(P4 + 'lab_analysis_contrasts.csv'), 'id')
     defs = [('clip', 'clip', r'unclipped$-$clipped, depth 3'), ('horizon', 'depth', r'depth 0$-$depth 3, unclipped'),
             ('wgreedy_minus_matched_learner', 'learning', W + r'$-$objective-matched value learner'),
             ('total_wgreedy_minus_value_PE', 'total', W + r'$-$' + VPE),
-            ('wgreedy_minus_matched_learner_d0L', r'learning, $T{=}60$ states',
-             W + r'$-$objective-matched learner with states from all 60 steps'),
-            ('collection_effect', 'collection', r'$T{=}60$ states$-$first-10-step states, depth 0')]
+            ('wgreedy_minus_matched_learner_d0L', r'learning, extended collection',
+             W + r'$-$objective-matched learner with the extended collection'),
+            ('collection_effect', 'collection', r'extended$-$standard collection, depth 0')]
     body = [f'{nm} & {d} & {eff(ct[i])} & {bci(ct[i])} & {seeds(ct[i])}' for i, nm, d in defs]
     write('lab_contrasts', tab('lp{6.2cm}llr', r'Term & Definition & pp, 95\% CI & Bonferroni & seeds', body))
 

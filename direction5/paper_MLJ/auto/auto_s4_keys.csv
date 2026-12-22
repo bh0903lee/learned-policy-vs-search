@@ -1111,32 +1111,32 @@ sv:contrast/sv_k2_minus_wgreedy6:m,0.4,mlj_s5_r_mlj_s5_sv_contrasts.csv,17
 sv:contrast/sv_k2_minus_wgreedy6:ms,+0.4,mlj_s5_r_mlj_s5_sv_contrasts.csv,17
 sv:contrast/sv_k2_minus_wgreedy6:ci,"[-2.3,3.2]",mlj_s5_r_mlj_s5_sv_contrasts.csv,17
 sv:contrast/sv_k2_minus_wgreedy6:n,20,mlj_s5_r_mlj_s5_sv_contrasts.csv,17
-sv:contrast/sv_k2_minus_wgreedy6:np,12,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),17
+sv:contrast/sv_k2_minus_wgreedy6:np,12,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),98
 sv:contrast/sv_k2_minus_wgreedy1:m,31.8,mlj_s5_r_mlj_s5_sv_contrasts.csv,18
 sv:contrast/sv_k2_minus_wgreedy1:ms,+31.8,mlj_s5_r_mlj_s5_sv_contrasts.csv,18
 sv:contrast/sv_k2_minus_wgreedy1:ci,"[29.0,34.5]",mlj_s5_r_mlj_s5_sv_contrasts.csv,18
 sv:contrast/sv_k2_minus_wgreedy1:n,20,mlj_s5_r_mlj_s5_sv_contrasts.csv,18
-sv:contrast/sv_k2_minus_wgreedy1:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),18
+sv:contrast/sv_k2_minus_wgreedy1:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),99
 sv:contrast/sv_k2_minus_wgreedy2:m,19.4,mlj_s5_r_mlj_s5_sv_contrasts.csv,19
 sv:contrast/sv_k2_minus_wgreedy2:ms,+19.4,mlj_s5_r_mlj_s5_sv_contrasts.csv,19
 sv:contrast/sv_k2_minus_wgreedy2:ci,"[15.8,22.9]",mlj_s5_r_mlj_s5_sv_contrasts.csv,19
 sv:contrast/sv_k2_minus_wgreedy2:n,20,mlj_s5_r_mlj_s5_sv_contrasts.csv,19
-sv:contrast/sv_k2_minus_wgreedy2:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),19
+sv:contrast/sv_k2_minus_wgreedy2:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),100
 sv:contrast/sv_k1_minus_dagger_tight:m,0.0,mlj_s5_r_mlj_s5_sv_contrasts.csv,20
 sv:contrast/sv_k1_minus_dagger_tight:ms,0.0,mlj_s5_r_mlj_s5_sv_contrasts.csv,20
 sv:contrast/sv_k1_minus_dagger_tight:ci,"[0.0,0.0]",mlj_s5_r_mlj_s5_sv_contrasts.csv,20
 sv:contrast/sv_k1_minus_dagger_tight:n,20,mlj_s5_r_mlj_s5_sv_contrasts.csv,20
-sv:contrast/sv_k1_minus_dagger_tight:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),20
+sv:contrast/sv_k1_minus_dagger_tight:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),101
 sv:contrast/sv_k2_minus_dagger_tight:m,13.1,mlj_s5_r_mlj_s5_sv_contrasts.csv,21
 sv:contrast/sv_k2_minus_dagger_tight:ms,+13.1,mlj_s5_r_mlj_s5_sv_contrasts.csv,21
 sv:contrast/sv_k2_minus_dagger_tight:ci,"[11.0,15.3]",mlj_s5_r_mlj_s5_sv_contrasts.csv,21
 sv:contrast/sv_k2_minus_dagger_tight:n,20,mlj_s5_r_mlj_s5_sv_contrasts.csv,21
-sv:contrast/sv_k2_minus_dagger_tight:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),21
+sv:contrast/sv_k2_minus_dagger_tight:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),102
 sv:contrast/sv_k1_minus_wgreedy1:m,18.7,mlj_s5_r_mlj_s5_sv_contrasts.csv,22
 sv:contrast/sv_k1_minus_wgreedy1:ms,+18.7,mlj_s5_r_mlj_s5_sv_contrasts.csv,22
 sv:contrast/sv_k1_minus_wgreedy1:ci,"[16.2,21.1]",mlj_s5_r_mlj_s5_sv_contrasts.csv,22
 sv:contrast/sv_k1_minus_wgreedy1:n,20,mlj_s5_r_mlj_s5_sv_contrasts.csv,22
-sv:contrast/sv_k1_minus_wgreedy1:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),22
+sv:contrast/sv_k1_minus_wgreedy1:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_sv_contrasts.csv),103
 tr:level/dagger_tight_T60_r60:m,52.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,2
 tr:level/dagger_tight_T60_r60:ms,+52.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,2
 tr:level/dagger_tight_T60_r60:ci,"[49.0,54.8]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,2
@@ -1285,413 +1285,413 @@ tr:b/dagger_tight_T60_r60:m,12.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,38
 tr:b/dagger_tight_T60_r60:ms,+12.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,38
 tr:b/dagger_tight_T60_r60:ci,"[9.5,15.7]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,38
 tr:b/dagger_tight_T60_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,38
-tr:b/dagger_tight_T60_r60:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),38
+tr:b/dagger_tight_T60_r60:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),104
 tr:c/dagger_tight_T60_r60:m,18.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,39
 tr:c/dagger_tight_T60_r60:ms,+18.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,39
 tr:c/dagger_tight_T60_r60:ci,"[16.2,21.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,39
 tr:c/dagger_tight_T60_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,39
-tr:c/dagger_tight_T60_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),39
+tr:c/dagger_tight_T60_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),105
 tr:b/dagger_tight_T60_r120:m,12.5,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,40
 tr:b/dagger_tight_T60_r120:ms,+12.5,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,40
 tr:b/dagger_tight_T60_r120:ci,"[9.2,15.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,40
 tr:b/dagger_tight_T60_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,40
-tr:b/dagger_tight_T60_r120:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),40
+tr:b/dagger_tight_T60_r120:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),106
 tr:c/dagger_tight_T60_r120:m,19.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,41
 tr:c/dagger_tight_T60_r120:ms,+19.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,41
 tr:c/dagger_tight_T60_r120:ci,"[16.7,21.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,41
 tr:c/dagger_tight_T60_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,41
-tr:c/dagger_tight_T60_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),41
+tr:c/dagger_tight_T60_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),107
 tr:b/dagger_tight_T60_r240:m,12.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,42
 tr:b/dagger_tight_T60_r240:ms,+12.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,42
 tr:b/dagger_tight_T60_r240:ci,"[9.0,15.3]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,42
 tr:b/dagger_tight_T60_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,42
-tr:b/dagger_tight_T60_r240:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),42
+tr:b/dagger_tight_T60_r240:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),108
 tr:c/dagger_tight_T60_r240:m,19.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,43
 tr:c/dagger_tight_T60_r240:ms,+19.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,43
 tr:c/dagger_tight_T60_r240:ci,"[17.0,22.0]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,43
 tr:c/dagger_tight_T60_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,43
-tr:c/dagger_tight_T60_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),43
+tr:c/dagger_tight_T60_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),109
 tr:a/dagger_tight_T120_r60:m,-0.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,44
 tr:a/dagger_tight_T120_r60:ms,-0.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,44
 tr:a/dagger_tight_T120_r60:ci,"[-3.9,2.2]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,44
 tr:a/dagger_tight_T120_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,44
-tr:a/dagger_tight_T120_r60:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),44
+tr:a/dagger_tight_T120_r60:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),110
 tr:b/dagger_tight_T120_r60:m,13.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,45
 tr:b/dagger_tight_T120_r60:ms,+13.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,45
 tr:b/dagger_tight_T120_r60:ci,"[10.4,16.2]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,45
 tr:b/dagger_tight_T120_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,45
-tr:b/dagger_tight_T120_r60:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),45
+tr:b/dagger_tight_T120_r60:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),111
 tr:c/dagger_tight_T120_r60:m,18.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,46
 tr:c/dagger_tight_T120_r60:ms,+18.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,46
 tr:c/dagger_tight_T120_r60:ci,"[15.1,20.8]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,46
 tr:c/dagger_tight_T120_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,46
-tr:c/dagger_tight_T120_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),46
+tr:c/dagger_tight_T120_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),112
 tr:a/dagger_tight_T120_r120:m,-0.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,47
 tr:a/dagger_tight_T120_r120:ms,-0.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,47
 tr:a/dagger_tight_T120_r120:ci,"[-3.9,2.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,47
 tr:a/dagger_tight_T120_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,47
-tr:a/dagger_tight_T120_r120:np,9,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),47
+tr:a/dagger_tight_T120_r120:np,9,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),113
 tr:b/dagger_tight_T120_r120:m,13.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,48
 tr:b/dagger_tight_T120_r120:ms,+13.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,48
 tr:b/dagger_tight_T120_r120:ci,"[10.2,16.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,48
 tr:b/dagger_tight_T120_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,48
-tr:b/dagger_tight_T120_r120:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),48
+tr:b/dagger_tight_T120_r120:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),114
 tr:c/dagger_tight_T120_r120:m,18.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,49
 tr:c/dagger_tight_T120_r120:ms,+18.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,49
 tr:c/dagger_tight_T120_r120:ci,"[15.4,21.2]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,49
 tr:c/dagger_tight_T120_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,49
-tr:c/dagger_tight_T120_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),49
+tr:c/dagger_tight_T120_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),115
 tr:a/dagger_tight_T120_r240:m,-0.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,50
 tr:a/dagger_tight_T120_r240:ms,-0.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,50
 tr:a/dagger_tight_T120_r240:ci,"[-4.0,2.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,50
 tr:a/dagger_tight_T120_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,50
-tr:a/dagger_tight_T120_r240:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),50
+tr:a/dagger_tight_T120_r240:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),116
 tr:a/dagger_tight_T120_r240:bci,"[-5.3,3.2]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,50
 tr:b/dagger_tight_T120_r240:m,13.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,51
 tr:b/dagger_tight_T120_r240:ms,+13.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,51
 tr:b/dagger_tight_T120_r240:ci,"[9.9,16.0]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,51
 tr:b/dagger_tight_T120_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,51
-tr:b/dagger_tight_T120_r240:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),51
+tr:b/dagger_tight_T120_r240:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),117
 tr:c/dagger_tight_T120_r240:m,18.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,52
 tr:c/dagger_tight_T120_r240:ms,+18.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,52
 tr:c/dagger_tight_T120_r240:ci,"[15.7,21.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,52
 tr:c/dagger_tight_T120_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,52
-tr:c/dagger_tight_T120_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),52
+tr:c/dagger_tight_T120_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),118
 tr:a/dagger_tight_T240_r60:m,-1.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,53
 tr:a/dagger_tight_T240_r60:ms,-1.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,53
 tr:a/dagger_tight_T240_r60:ci,"[-3.9,0.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,53
 tr:a/dagger_tight_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,53
-tr:a/dagger_tight_T240_r60:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),53
+tr:a/dagger_tight_T240_r60:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),119
 tr:b/dagger_tight_T240_r60:m,14.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,54
 tr:b/dagger_tight_T240_r60:ms,+14.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,54
 tr:b/dagger_tight_T240_r60:ci,"[11.7,16.8]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,54
 tr:b/dagger_tight_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,54
-tr:b/dagger_tight_T240_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),54
+tr:b/dagger_tight_T240_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),120
 tr:c/dagger_tight_T240_r60:m,17.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,55
 tr:c/dagger_tight_T240_r60:ms,+17.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,55
 tr:c/dagger_tight_T240_r60:ci,"[15.1,19.3]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,55
 tr:c/dagger_tight_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,55
-tr:c/dagger_tight_T240_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),55
+tr:c/dagger_tight_T240_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),121
 tr:a/dagger_tight_T240_r120:m,-1.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,56
 tr:a/dagger_tight_T240_r120:ms,-1.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,56
 tr:a/dagger_tight_T240_r120:ci,"[-3.9,0.8]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,56
 tr:a/dagger_tight_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,56
-tr:a/dagger_tight_T240_r120:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),56
+tr:a/dagger_tight_T240_r120:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),122
 tr:b/dagger_tight_T240_r120:m,14.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,57
 tr:b/dagger_tight_T240_r120:ms,+14.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,57
 tr:b/dagger_tight_T240_r120:ci,"[11.5,16.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,57
 tr:b/dagger_tight_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,57
-tr:b/dagger_tight_T240_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),57
+tr:b/dagger_tight_T240_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),123
 tr:c/dagger_tight_T240_r120:m,17.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,58
 tr:c/dagger_tight_T240_r120:ms,+17.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,58
 tr:c/dagger_tight_T240_r120:ci,"[15.6,19.8]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,58
 tr:c/dagger_tight_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,58
-tr:c/dagger_tight_T240_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),58
+tr:c/dagger_tight_T240_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),124
 tr:a/dagger_tight_T240_r240:m,-1.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,59
 tr:a/dagger_tight_T240_r240:ms,-1.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,59
 tr:a/dagger_tight_T240_r240:ci,"[-3.6,1.3]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,59
 tr:a/dagger_tight_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,59
-tr:a/dagger_tight_T240_r240:np,10,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),59
+tr:a/dagger_tight_T240_r240:np,10,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),125
 tr:a/dagger_tight_T240_r240:bci,"[-4.5,2.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,59
 tr:b/dagger_tight_T240_r240:m,13.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,60
 tr:b/dagger_tight_T240_r240:ms,+13.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,60
 tr:b/dagger_tight_T240_r240:ci,"[10.7,16.0]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,60
 tr:b/dagger_tight_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,60
-tr:b/dagger_tight_T240_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),60
+tr:b/dagger_tight_T240_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),126
 tr:c/dagger_tight_T240_r240:m,18.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,61
 tr:c/dagger_tight_T240_r240:ms,+18.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,61
 tr:c/dagger_tight_T240_r240:ci,"[16.3,20.7]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,61
 tr:c/dagger_tight_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,61
-tr:c/dagger_tight_T240_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),61
+tr:c/dagger_tight_T240_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),127
 tr:b/bc_tight_T60_r60:m,21.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,62
 tr:b/bc_tight_T60_r60:ms,+21.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,62
 tr:b/bc_tight_T60_r60:ci,"[17.9,24.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,62
 tr:b/bc_tight_T60_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,62
-tr:b/bc_tight_T60_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),62
+tr:b/bc_tight_T60_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),128
 tr:c/bc_tight_T60_r60:m,10.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,63
 tr:c/bc_tight_T60_r60:ms,+10.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,63
 tr:c/bc_tight_T60_r60:ci,"[7.9,12.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,63
 tr:c/bc_tight_T60_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,63
-tr:c/bc_tight_T60_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),63
+tr:c/bc_tight_T60_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),129
 tr:b/bc_tight_T60_r120:m,20.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,64
 tr:b/bc_tight_T60_r120:ms,+20.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,64
 tr:b/bc_tight_T60_r120:ci,"[17.4,23.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,64
 tr:b/bc_tight_T60_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,64
-tr:b/bc_tight_T60_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),64
+tr:b/bc_tight_T60_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),130
 tr:c/bc_tight_T60_r120:m,11.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,65
 tr:c/bc_tight_T60_r120:ms,+11.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,65
 tr:c/bc_tight_T60_r120:ci,"[8.5,13.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,65
 tr:c/bc_tight_T60_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,65
-tr:c/bc_tight_T60_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),65
+tr:c/bc_tight_T60_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),131
 tr:b/bc_tight_T60_r240:m,20.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,66
 tr:b/bc_tight_T60_r240:ms,+20.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,66
 tr:b/bc_tight_T60_r240:ci,"[17.2,23.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,66
 tr:b/bc_tight_T60_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,66
-tr:b/bc_tight_T60_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),66
+tr:b/bc_tight_T60_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),132
 tr:c/bc_tight_T60_r240:m,11.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,67
 tr:c/bc_tight_T60_r240:ms,+11.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,67
 tr:c/bc_tight_T60_r240:ci,"[8.9,13.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,67
 tr:c/bc_tight_T60_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,67
-tr:c/bc_tight_T60_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),67
+tr:c/bc_tight_T60_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),133
 tr:a/bc_tight_T240_r60:m,-7.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,68
 tr:a/bc_tight_T240_r60:ms,-7.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,68
 tr:a/bc_tight_T240_r60:ci,"[-9.3,-4.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,68
 tr:a/bc_tight_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,68
-tr:a/bc_tight_T240_r60:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),68
+tr:a/bc_tight_T240_r60:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),134
 tr:b/bc_tight_T240_r60:m,28.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,69
 tr:b/bc_tight_T240_r60:ms,+28.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,69
 tr:b/bc_tight_T240_r60:ci,"[25.6,30.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,69
 tr:b/bc_tight_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,69
-tr:b/bc_tight_T240_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),69
+tr:b/bc_tight_T240_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),135
 tr:c/bc_tight_T240_r60:m,3.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,70
 tr:c/bc_tight_T240_r60:ms,+3.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,70
 tr:c/bc_tight_T240_r60:ci,"[0.8,5.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,70
 tr:c/bc_tight_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,70
-tr:c/bc_tight_T240_r60:np,13,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),70
+tr:c/bc_tight_T240_r60:np,13,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),136
 tr:a/bc_tight_T240_r120:m,-6.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,71
 tr:a/bc_tight_T240_r120:ms,-6.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,71
 tr:a/bc_tight_T240_r120:ci,"[-8.3,-3.7]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,71
 tr:a/bc_tight_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,71
-tr:a/bc_tight_T240_r120:np,4,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),71
+tr:a/bc_tight_T240_r120:np,4,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),137
 tr:b/bc_tight_T240_r120:m,26.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,72
 tr:b/bc_tight_T240_r120:ms,+26.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,72
 tr:b/bc_tight_T240_r120:ci,"[24.1,29.2]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,72
 tr:b/bc_tight_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,72
-tr:b/bc_tight_T240_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),72
+tr:b/bc_tight_T240_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),138
 tr:c/bc_tight_T240_r120:m,4.9,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,73
 tr:c/bc_tight_T240_r120:ms,+4.9,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,73
 tr:c/bc_tight_T240_r120:ci,"[2.4,7.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,73
 tr:c/bc_tight_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,73
-tr:c/bc_tight_T240_r120:np,15,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),73
+tr:c/bc_tight_T240_r120:np,15,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),139
 tr:a/bc_tight_T240_r240:m,-5.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,74
 tr:a/bc_tight_T240_r240:ms,-5.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,74
 tr:a/bc_tight_T240_r240:ci,"[-7.5,-2.7]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,74
 tr:a/bc_tight_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,74
-tr:a/bc_tight_T240_r240:np,4,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),74
+tr:a/bc_tight_T240_r240:np,4,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),140
 tr:a/bc_tight_T240_r240:bci,"[-8.2,-1.8]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,74
 tr:b/bc_tight_T240_r240:m,25.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,75
 tr:b/bc_tight_T240_r240:ms,+25.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,75
 tr:b/bc_tight_T240_r240:ci,"[23.1,28.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,75
 tr:b/bc_tight_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,75
-tr:b/bc_tight_T240_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),75
+tr:b/bc_tight_T240_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),141
 tr:c/bc_tight_T240_r240:m,6.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,76
 tr:c/bc_tight_T240_r240:ms,+6.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,76
 tr:c/bc_tight_T240_r240:ci,"[3.7,8.7]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,76
 tr:c/bc_tight_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,76
-tr:c/bc_tight_T240_r240:np,17,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),76
+tr:c/bc_tight_T240_r240:np,17,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),142
 tr:b/reinforce_T60_r60:m,42.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,77
 tr:b/reinforce_T60_r60:ms,+42.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,77
 tr:b/reinforce_T60_r60:ci,"[38.7,45.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,77
 tr:b/reinforce_T60_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,77
-tr:b/reinforce_T60_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),77
+tr:b/reinforce_T60_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),143
 tr:c/reinforce_T60_r60:m,-10.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,78
 tr:c/reinforce_T60_r60:ms,-10.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,78
 tr:c/reinforce_T60_r60:ci,"[-13.5,-8.0]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,78
 tr:c/reinforce_T60_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,78
-tr:c/reinforce_T60_r60:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),78
+tr:c/reinforce_T60_r60:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),144
 tr:b/reinforce_T60_r120:m,42.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,79
 tr:b/reinforce_T60_r120:ms,+42.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,79
 tr:b/reinforce_T60_r120:ci,"[39.1,45.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,79
 tr:b/reinforce_T60_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,79
-tr:b/reinforce_T60_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),79
+tr:b/reinforce_T60_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),145
 tr:c/reinforce_T60_r120:m,-11.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,80
 tr:c/reinforce_T60_r120:ms,-11.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,80
 tr:c/reinforce_T60_r120:ci,"[-13.8,-8.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,80
 tr:c/reinforce_T60_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,80
-tr:c/reinforce_T60_r120:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),80
+tr:c/reinforce_T60_r120:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),146
 tr:b/reinforce_T60_r240:m,42.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,81
 tr:b/reinforce_T60_r240:ms,+42.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,81
 tr:b/reinforce_T60_r240:ci,"[39.2,46.2]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,81
 tr:b/reinforce_T60_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,81
-tr:b/reinforce_T60_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),81
+tr:b/reinforce_T60_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),147
 tr:c/reinforce_T60_r240:m,-11.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,82
 tr:c/reinforce_T60_r240:ms,-11.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,82
 tr:c/reinforce_T60_r240:ci,"[-13.8,-8.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,82
 tr:c/reinforce_T60_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,82
-tr:c/reinforce_T60_r240:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),82
+tr:c/reinforce_T60_r240:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),148
 tr:a/reinforce_T240_r60:m,1.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,83
 tr:a/reinforce_T240_r60:ms,+1.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,83
 tr:a/reinforce_T240_r60:ci,"[-1.6,4.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,83
 tr:a/reinforce_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,83
-tr:a/reinforce_T240_r60:np,13,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),83
+tr:a/reinforce_T240_r60:np,13,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),149
 tr:b/reinforce_T240_r60:m,40.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,84
 tr:b/reinforce_T240_r60:ms,+40.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,84
 tr:b/reinforce_T240_r60:ci,"[37.0,43.7]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,84
 tr:b/reinforce_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,84
-tr:b/reinforce_T240_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),84
+tr:b/reinforce_T240_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),150
 tr:c/reinforce_T240_r60:m,-9.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,85
 tr:c/reinforce_T240_r60:ms,-9.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,85
 tr:c/reinforce_T240_r60:ci,"[-12.0,-5.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,85
 tr:c/reinforce_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,85
-tr:c/reinforce_T240_r60:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),85
+tr:c/reinforce_T240_r60:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),151
 tr:a/reinforce_T240_r120:m,2.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,86
 tr:a/reinforce_T240_r120:ms,+2.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,86
 tr:a/reinforce_T240_r120:ci,"[-1.4,5.4]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,86
 tr:a/reinforce_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,86
-tr:a/reinforce_T240_r120:np,14,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),86
+tr:a/reinforce_T240_r120:np,14,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),152
 tr:b/reinforce_T240_r120:m,40.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,87
 tr:b/reinforce_T240_r120:ms,+40.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,87
 tr:b/reinforce_T240_r120:ci,"[36.6,43.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,87
 tr:b/reinforce_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,87
-tr:b/reinforce_T240_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),87
+tr:b/reinforce_T240_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),153
 tr:c/reinforce_T240_r120:m,-8.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,88
 tr:c/reinforce_T240_r120:ms,-8.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,88
 tr:c/reinforce_T240_r120:ci,"[-11.9,-5.2]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,88
 tr:c/reinforce_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,88
-tr:c/reinforce_T240_r120:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),88
+tr:c/reinforce_T240_r120:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),154
 tr:a/reinforce_T240_r240:m,2.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,89
 tr:a/reinforce_T240_r240:ms,+2.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,89
 tr:a/reinforce_T240_r240:ci,"[-1.0,6.2]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,89
 tr:a/reinforce_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,89
-tr:a/reinforce_T240_r240:np,14,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),89
+tr:a/reinforce_T240_r240:np,14,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),155
 tr:a/reinforce_T240_r240:bci,"[-2.6,7.2]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,89
 tr:b/reinforce_T240_r240:m,40.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,90
 tr:b/reinforce_T240_r240:ms,+40.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,90
 tr:b/reinforce_T240_r240:ci,"[36.1,43.8]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,90
 tr:b/reinforce_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,90
-tr:b/reinforce_T240_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),90
+tr:b/reinforce_T240_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),156
 tr:c/reinforce_T240_r240:m,-8.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,91
 tr:c/reinforce_T240_r240:ms,-8.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,91
 tr:c/reinforce_T240_r240:ci,"[-11.7,-4.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,91
 tr:c/reinforce_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,91
-tr:c/reinforce_T240_r240:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),91
+tr:c/reinforce_T240_r240:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),157
 tr:b/bc_T60_r60:m,36.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,92
 tr:b/bc_T60_r60:ms,+36.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,92
 tr:b/bc_T60_r60:ci,"[33.2,39.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,92
 tr:b/bc_T60_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,92
-tr:b/bc_T60_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),92
+tr:b/bc_T60_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),158
 tr:c/bc_T60_r60:m,-5.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,93
 tr:c/bc_T60_r60:ms,-5.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,93
 tr:c/bc_T60_r60:ci,"[-7.6,-2.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,93
 tr:c/bc_T60_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,93
-tr:c/bc_T60_r60:np,4,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),93
+tr:c/bc_T60_r60:np,4,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),159
 tr:b/bc_T60_r120:m,36.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,94
 tr:b/bc_T60_r120:ms,+36.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,94
 tr:b/bc_T60_r120:ci,"[33.4,40.3]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,94
 tr:b/bc_T60_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,94
-tr:b/bc_T60_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),94
+tr:b/bc_T60_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),160
 tr:c/bc_T60_r120:m,-5.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,95
 tr:c/bc_T60_r120:ms,-5.1,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,95
 tr:c/bc_T60_r120:ci,"[-7.8,-2.4]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,95
 tr:c/bc_T60_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,95
-tr:c/bc_T60_r120:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),95
+tr:c/bc_T60_r120:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),161
 tr:b/bc_T60_r240:m,36.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,96
 tr:b/bc_T60_r240:ms,+36.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,96
 tr:b/bc_T60_r240:ci,"[33.1,40.3]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,96
 tr:b/bc_T60_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,96
-tr:b/bc_T60_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),96
+tr:b/bc_T60_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),162
 tr:c/bc_T60_r240:m,-4.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,97
 tr:c/bc_T60_r240:ms,-4.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,97
 tr:c/bc_T60_r240:ci,"[-7.6,-1.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,97
 tr:c/bc_T60_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,97
-tr:c/bc_T60_r240:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),97
+tr:c/bc_T60_r240:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),163
 tr:a/bc_T120_r60:m,0.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,98
 tr:a/bc_T120_r60:ms,+0.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,98
 tr:a/bc_T120_r60:ci,"[-1.6,1.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,98
 tr:a/bc_T120_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,98
-tr:a/bc_T120_r60:np,6,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),98
+tr:a/bc_T120_r60:np,6,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),164
 tr:b/bc_T120_r60:m,36.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,99
 tr:b/bc_T120_r60:ms,+36.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,99
 tr:b/bc_T120_r60:ci,"[32.9,40.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,99
 tr:b/bc_T120_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,99
-tr:b/bc_T120_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),99
+tr:b/bc_T120_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),165
 tr:c/bc_T120_r60:m,-5.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,100
 tr:c/bc_T120_r60:ms,-5.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,100
 tr:c/bc_T120_r60:ci,"[-7.6,-2.4]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,100
 tr:c/bc_T120_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,100
-tr:c/bc_T120_r60:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),100
+tr:c/bc_T120_r60:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),166
 tr:a/bc_T120_r120:m,0.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,101
 tr:a/bc_T120_r120:ms,+0.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,101
 tr:a/bc_T120_r120:ci,"[-1.7,2.0]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,101
 tr:a/bc_T120_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,101
-tr:a/bc_T120_r120:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),101
+tr:a/bc_T120_r120:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),167
 tr:b/bc_T120_r120:m,36.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,102
 tr:b/bc_T120_r120:ms,+36.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,102
 tr:b/bc_T120_r120:ci,"[33.1,40.4]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,102
 tr:b/bc_T120_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,102
-tr:b/bc_T120_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),102
+tr:b/bc_T120_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),168
 tr:c/bc_T120_r120:m,-5.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,103
 tr:c/bc_T120_r120:ms,-5.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,103
 tr:c/bc_T120_r120:ci,"[-7.8,-2.4]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,103
 tr:c/bc_T120_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,103
-tr:c/bc_T120_r120:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),103
+tr:c/bc_T120_r120:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),169
 tr:a/bc_T120_r240:m,-0.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,104
 tr:a/bc_T120_r240:ms,-0.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,104
 tr:a/bc_T120_r240:ci,"[-1.9,1.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,104
 tr:a/bc_T120_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,104
-tr:a/bc_T120_r240:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),104
+tr:a/bc_T120_r240:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),170
 tr:a/bc_T120_r240:bci,"[-2.4,2.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,104
 tr:b/bc_T120_r240:m,36.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,105
 tr:b/bc_T120_r240:ms,+36.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,105
 tr:b/bc_T120_r240:ci,"[32.9,40.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,105
 tr:b/bc_T120_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,105
-tr:b/bc_T120_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),105
+tr:b/bc_T120_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),171
 tr:c/bc_T120_r240:m,-4.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,106
 tr:c/bc_T120_r240:ms,-4.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,106
 tr:c/bc_T120_r240:ci,"[-7.7,-2.1]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,106
 tr:c/bc_T120_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,106
-tr:c/bc_T120_r240:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),106
+tr:c/bc_T120_r240:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),172
 tr:a/bc_T240_r60:m,-1.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,107
 tr:a/bc_T240_r60:ms,-1.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,107
 tr:a/bc_T240_r60:ci,"[-3.7,0.4]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,107
 tr:a/bc_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,107
-tr:a/bc_T240_r60:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),107
+tr:a/bc_T240_r60:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),173
 tr:b/bc_T240_r60:m,38.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,108
 tr:b/bc_T240_r60:ms,+38.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,108
 tr:b/bc_T240_r60:ci,"[35.0,41.2]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,108
 tr:b/bc_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,108
-tr:b/bc_T240_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),108
+tr:b/bc_T240_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),174
 tr:c/bc_T240_r60:m,-6.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,109
 tr:c/bc_T240_r60:ms,-6.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,109
 tr:c/bc_T240_r60:ci,"[-8.9,-4.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,109
 tr:c/bc_T240_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,109
-tr:c/bc_T240_r60:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),109
+tr:c/bc_T240_r60:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),175
 tr:a/bc_T240_r120:m,-1.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,110
 tr:a/bc_T240_r120:ms,-1.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,110
 tr:a/bc_T240_r120:ci,"[-3.8,0.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,110
 tr:a/bc_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,110
-tr:a/bc_T240_r120:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),110
+tr:a/bc_T240_r120:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),176
 tr:b/bc_T240_r120:m,38.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,111
 tr:b/bc_T240_r120:ms,+38.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,111
 tr:b/bc_T240_r120:ci,"[35.1,41.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,111
 tr:b/bc_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,111
-tr:b/bc_T240_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),111
+tr:b/bc_T240_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),177
 tr:c/bc_T240_r120:m,-6.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,112
 tr:c/bc_T240_r120:ms,-6.7,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,112
 tr:c/bc_T240_r120:ci,"[-9.1,-4.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,112
 tr:c/bc_T240_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,112
-tr:c/bc_T240_r120:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),112
+tr:c/bc_T240_r120:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),178
 tr:a/bc_T240_r240:m,-1.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,113
 tr:a/bc_T240_r240:ms,-1.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,113
 tr:a/bc_T240_r240:ci,"[-3.9,0.8]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,113
 tr:a/bc_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,113
-tr:a/bc_T240_r240:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),113
+tr:a/bc_T240_r240:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),179
 tr:a/bc_T240_r240:bci,"[-4.6,1.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,113
 tr:b/bc_T240_r240:m,38.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,114
 tr:b/bc_T240_r240:ms,+38.2,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,114
 tr:b/bc_T240_r240:ci,"[34.8,41.5]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,114
 tr:b/bc_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,114
-tr:b/bc_T240_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),114
+tr:b/bc_T240_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),180
 tr:c/bc_T240_r240:m,-6.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,115
 tr:c/bc_T240_r240:ms,-6.3,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,115
 tr:c/bc_T240_r240:ci,"[-8.8,-4.0]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,115
 tr:c/bc_T240_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,115
-tr:c/bc_T240_r240:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),115
+tr:c/bc_T240_r240:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),181
 tr:ref/wgreedy_r60:m,31.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,116
 tr:ref/wgreedy_r60:ms,+31.4,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,116
 tr:ref/wgreedy_r60:ci,"[29.3,33.4]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,116
 tr:ref/wgreedy_r60:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,116
-tr:ref/wgreedy_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),116
+tr:ref/wgreedy_r60:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),182
 tr:ref/wgreedy_r120:m,31.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,117
 tr:ref/wgreedy_r120:ms,+31.6,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,117
 tr:ref/wgreedy_r120:ci,"[29.5,33.6]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,117
 tr:ref/wgreedy_r120:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,117
-tr:ref/wgreedy_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),117
+tr:ref/wgreedy_r120:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),183
 tr:ref/wgreedy_r240:m,31.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,118
 tr:ref/wgreedy_r240:ms,+31.8,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,118
 tr:ref/wgreedy_r240:ci,"[29.6,33.9]",mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,118
 tr:ref/wgreedy_r240:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,118
-tr:ref/wgreedy_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),118
+tr:ref/wgreedy_r240:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_tretrain_protocolrule.csv),184
 tr:derived/maxread:m,1.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,119
 tr:derived/maxread:ms,+1.0,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,119
 tr:derived/maxread:n,20,mlj_s5_r_mlj_s5_tretrain_protocolrule.csv,119
@@ -2836,13 +2836,13 @@ c61:dagger_tight_minus_best_greedy_at_61_calls__Kp1:m,10.2,mlj_s5x_r_mlj_s5x_cos
 c61:dagger_tight_minus_best_greedy_at_61_calls__Kp1:ms,+10.2,mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv,2
 c61:dagger_tight_minus_best_greedy_at_61_calls__Kp1:ci,"[6.9,13.8]",mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv,2
 c61:dagger_tight_minus_best_greedy_at_61_calls__Kp1:n,20,mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv,2
-c61:dagger_tight_minus_best_greedy_at_61_calls__Kp1:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv),2
+c61:dagger_tight_minus_best_greedy_at_61_calls__Kp1:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv),20
 c61:dagger_tight_minus_best_greedy_at_61_calls__Kp1:bci,"[6.4,14.0]",mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv,2
 c61:dagger_tight_minus_best_greedy_at_61_calls__K:m,7.7,mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv,3
 c61:dagger_tight_minus_best_greedy_at_61_calls__K:ms,+7.7,mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv,3
 c61:dagger_tight_minus_best_greedy_at_61_calls__K:ci,"[4.5,10.8]",mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv,3
 c61:dagger_tight_minus_best_greedy_at_61_calls__K:n,20,mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv,3
-c61:dagger_tight_minus_best_greedy_at_61_calls__K:np,18,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv),3
+c61:dagger_tight_minus_best_greedy_at_61_calls__K:np,18,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv),21
 c61:dagger_tight_minus_best_greedy_at_61_calls__K:bci,"[4.1,11.3]",mlj_s5x_r_mlj_s5x_cost61_analysis_contrasts.csv,3
 be61:calls:targets,"1{,}867",mlj_s5x_r_mlj_s5x_cost61_analysis_breakeven.csv,2
 be61:calls:search1,133.5,mlj_s5x_r_mlj_s5x_cost61_analysis_breakeven.csv,2
@@ -2972,32 +2972,32 @@ r10:rel_minus_rel_const/all:m,2.3,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,2
 r10:rel_minus_rel_const/all:ms,+2.3,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,2
 r10:rel_minus_rel_const/all:ci,"[1.0,3.4]",mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,2
 r10:rel_minus_rel_const/all:n,20,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,2
-r10:rel_minus_rel_const/all:np,16,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),2
+r10:rel_minus_rel_const/all:np,16,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),42
 r10:rel_minus_abs_clip/all:m,30.2,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,3
 r10:rel_minus_abs_clip/all:ms,+30.2,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,3
 r10:rel_minus_abs_clip/all:ci,"[25.7,34.8]",mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,3
 r10:rel_minus_abs_clip/all:n,20,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,3
-r10:rel_minus_abs_clip/all:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),3
+r10:rel_minus_abs_clip/all:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),43
 r10:rel_const_minus_abs_noclip/all:m,34.5,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,4
 r10:rel_const_minus_abs_noclip/all:ms,+34.5,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,4
 r10:rel_const_minus_abs_noclip/all:ci,"[31.8,37.3]",mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,4
 r10:rel_const_minus_abs_noclip/all:n,20,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,4
-r10:rel_const_minus_abs_noclip/all:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),4
+r10:rel_const_minus_abs_noclip/all:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),44
 r10:rel_minus_rel_const/connected:m,2.3,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,5
 r10:rel_minus_rel_const/connected:ms,+2.3,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,5
 r10:rel_minus_rel_const/connected:ci,"[1.0,3.6]",mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,5
 r10:rel_minus_rel_const/connected:n,20,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,5
-r10:rel_minus_rel_const/connected:np,16,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),5
+r10:rel_minus_rel_const/connected:np,16,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),45
 r10:rel_minus_abs_clip/connected:m,31.7,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,6
 r10:rel_minus_abs_clip/connected:ms,+31.7,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,6
 r10:rel_minus_abs_clip/connected:ci,"[27.2,36.3]",mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,6
 r10:rel_minus_abs_clip/connected:n,20,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,6
-r10:rel_minus_abs_clip/connected:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),6
+r10:rel_minus_abs_clip/connected:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),46
 r10:rel_const_minus_abs_noclip/connected:m,36.3,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,7
 r10:rel_const_minus_abs_noclip/connected:ms,+36.3,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,7
 r10:rel_const_minus_abs_noclip/connected:ci,"[33.6,39.1]",mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,7
 r10:rel_const_minus_abs_noclip/connected:n,20,mlj_s4_r_mlj_s4_rean_r10_contrasts.csv,7
-r10:rel_const_minus_abs_noclip/connected:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),7
+r10:rel_const_minus_abs_noclip/connected:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s4_r_mlj_s4_rean_r10_contrasts.csv),47
 r8:ws_p/low/random:m,32.3,mlj_s4_r_mlj_s4_rean_r8_strata.csv,2
 r8:ws_p/low/random:ms,+32.3,mlj_s4_r_mlj_s4_rean_r8_strata.csv,2
 r8:ws_p/low/random:ci,"[28.0,36.7]",mlj_s4_r_mlj_s4_rean_r8_strata.csv,2
@@ -4788,48 +4788,48 @@ s6a:A_D4sigma_minus_K6sigma:m,3.0,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,2
 s6a:A_D4sigma_minus_K6sigma:ms,+3.0,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,2
 s6a:A_D4sigma_minus_K6sigma:ci,"[1.0,5.0]",mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,2
 s6a:A_D4sigma_minus_K6sigma:n,20,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,2
-s6a:A_D4sigma_minus_K6sigma:np,15,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),2
+s6a:A_D4sigma_minus_K6sigma:np,15,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),22
 s6a:A_D4sigma_minus_K6sigma:bci,"[0.8,5.2]",mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,2
 s6a:A_D4sigma_minus_K6sigma__rest:m,3.2,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,3
 s6a:A_D4sigma_minus_K6sigma__rest:ms,+3.2,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,3
 s6a:A_D4sigma_minus_K6sigma__rest:ci,"[1.1,5.3]",mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,3
 s6a:A_D4sigma_minus_K6sigma__rest:n,20,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,3
-s6a:A_D4sigma_minus_K6sigma__rest:np,16,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),3
+s6a:A_D4sigma_minus_K6sigma__rest:np,16,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),23
 s6a:A_DiD_sigma_minus_default:m,-0.4,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,4
 s6a:A_DiD_sigma_minus_default:ms,-0.4,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,4
 s6a:A_DiD_sigma_minus_default:ci,"[-2.4,1.4]",mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,4
 s6a:A_DiD_sigma_minus_default:n,20,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,4
-s6a:A_DiD_sigma_minus_default:np,10,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),4
+s6a:A_DiD_sigma_minus_default:np,10,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),24
 s6a:A_D4sigma_fullprotocol_minus_frozen:m,-0.8,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,5
 s6a:A_D4sigma_fullprotocol_minus_frozen:ms,-0.8,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,5
 s6a:A_D4sigma_fullprotocol_minus_frozen:ci,"[-2.3,0.9]",mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,5
 s6a:A_D4sigma_fullprotocol_minus_frozen:n,20,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,5
-s6a:A_D4sigma_fullprotocol_minus_frozen:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),5
+s6a:A_D4sigma_fullprotocol_minus_frozen:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),25
 s6a:A_D4sigma_fullprotocol_minus_frozen__rest:m,-0.8,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,6
 s6a:A_D4sigma_fullprotocol_minus_frozen__rest:ms,-0.8,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,6
 s6a:A_D4sigma_fullprotocol_minus_frozen__rest:ci,"[-2.4,0.9]",mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,6
 s6a:A_D4sigma_fullprotocol_minus_frozen__rest:n,20,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,6
-s6a:A_D4sigma_fullprotocol_minus_frozen__rest:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),6
+s6a:A_D4sigma_fullprotocol_minus_frozen__rest:np,8,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),26
 s6a:A_D4sigma_minus_random:m,47.3,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,7
 s6a:A_D4sigma_minus_random:ms,+47.3,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,7
 s6a:A_D4sigma_minus_random:ci,"[44.4,50.1]",mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,7
 s6a:A_D4sigma_minus_random:n,20,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,7
-s6a:A_D4sigma_minus_random:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),7
+s6a:A_D4sigma_minus_random:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),27
 s6a:A_D4sigma_minus_random__rest:m,51.4,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,8
 s6a:A_D4sigma_minus_random__rest:ms,+51.4,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,8
 s6a:A_D4sigma_minus_random__rest:ci,"[48.8,54.0]",mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,8
 s6a:A_D4sigma_minus_random__rest:n,20,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,8
-s6a:A_D4sigma_minus_random__rest:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),8
+s6a:A_D4sigma_minus_random__rest:np,20,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),28
 s6a:A_D4sigma_minus_teacher_K8:m,-1.9,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,9
 s6a:A_D4sigma_minus_teacher_K8:ms,-1.9,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,9
 s6a:A_D4sigma_minus_teacher_K8:ci,"[-3.8,0.2]",mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,9
 s6a:A_D4sigma_minus_teacher_K8:n,20,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,9
-s6a:A_D4sigma_minus_teacher_K8:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),9
+s6a:A_D4sigma_minus_teacher_K8:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),29
 s6a:A_D4sigma_minus_teacher_K8__rest:m,-1.8,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,10
 s6a:A_D4sigma_minus_teacher_K8__rest:ms,-1.8,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,10
 s6a:A_D4sigma_minus_teacher_K8__rest:ci,"[-3.8,0.3]",mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,10
 s6a:A_D4sigma_minus_teacher_K8__rest:n,20,mlj_s6_r_mlj_s6_A_analysis_contrasts.csv,10
-s6a:A_D4sigma_minus_teacher_K8__rest:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),10
+s6a:A_D4sigma_minus_teacher_K8__rest:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_A_analysis_contrasts.csv),30
 s6al:dagger_tight_D4:m,68.9,mlj_s6_r_mlj_s6_A_analysis_levels.csv,2
 s6al:dagger_tight_D4:ms,+68.9,mlj_s6_r_mlj_s6_A_analysis_levels.csv,2
 s6al:dagger_tight_D4:ci,"[66.9,70.9]",mlj_s6_r_mlj_s6_A_analysis_levels.csv,2
@@ -5267,61 +5267,61 @@ s6c:C_D4uniform_minus_K6uniform:m,-12.9,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv
 s6c:C_D4uniform_minus_K6uniform:ms,-12.9,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,2
 s6c:C_D4uniform_minus_K6uniform:ci,"[-15.5,-10.4]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,2
 s6c:C_D4uniform_minus_K6uniform:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,2
-s6c:C_D4uniform_minus_K6uniform:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),2
+s6c:C_D4uniform_minus_K6uniform:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),31
 s6c:C_D4uniform_minus_K6uniform:bci,"[-15.6,-10.1]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,2
 s6c:C_D4uniform_minus_K6uniform__rest:m,-13.8,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,3
 s6c:C_D4uniform_minus_K6uniform__rest:ms,-13.8,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,3
 s6c:C_D4uniform_minus_K6uniform__rest:ci,"[-16.6,-11.1]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,3
 s6c:C_D4uniform_minus_K6uniform__rest:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,3
-s6c:C_D4uniform_minus_K6uniform__rest:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),3
+s6c:C_D4uniform_minus_K6uniform__rest:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),32
 s6c:C_pool_effect_random:m,-1.5,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,4
 s6c:C_pool_effect_random:ms,-1.5,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,4
 s6c:C_pool_effect_random:ci,"[-3.2,0.3]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,4
 s6c:C_pool_effect_random:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,4
-s6c:C_pool_effect_random:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),4
+s6c:C_pool_effect_random:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),33
 s6c:C_pool_effect_random:bci,"[-3.8,0.9]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,4
 s6c:C_pool_effect_random__rest:m,-1.4,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,5
 s6c:C_pool_effect_random__rest:ms,-1.4,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,5
 s6c:C_pool_effect_random__rest:ci,"[-3.6,0.7]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,5
 s6c:C_pool_effect_random__rest:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,5
-s6c:C_pool_effect_random__rest:np,10,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),5
+s6c:C_pool_effect_random__rest:np,10,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),34
 s6c:C_pool_effect_wgreedy_K6:m,6.6,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,6
 s6c:C_pool_effect_wgreedy_K6:ms,+6.6,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,6
 s6c:C_pool_effect_wgreedy_K6:ci,"[5.1,8.1]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,6
 s6c:C_pool_effect_wgreedy_K6:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,6
-s6c:C_pool_effect_wgreedy_K6:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),6
+s6c:C_pool_effect_wgreedy_K6:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),35
 s6c:C_pool_effect_wgreedy_K6:bci,"[4.5,8.7]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,6
 s6c:C_pool_effect_wgreedy_K6__rest:m,6.9,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,7
 s6c:C_pool_effect_wgreedy_K6__rest:ms,+6.9,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,7
 s6c:C_pool_effect_wgreedy_K6__rest:ci,"[5.3,8.5]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,7
 s6c:C_pool_effect_wgreedy_K6__rest:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,7
-s6c:C_pool_effect_wgreedy_K6__rest:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),7
+s6c:C_pool_effect_wgreedy_K6__rest:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),36
 s6c:C_pool_effect_dagger_tight_D4:m,-9.7,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,8
 s6c:C_pool_effect_dagger_tight_D4:ms,-9.7,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,8
 s6c:C_pool_effect_dagger_tight_D4:ci,"[-12.8,-6.8]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,8
 s6c:C_pool_effect_dagger_tight_D4:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,8
-s6c:C_pool_effect_dagger_tight_D4:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),8
+s6c:C_pool_effect_dagger_tight_D4:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),37
 s6c:C_pool_effect_dagger_tight_D4:bci,"[-13.8,-5.6]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,8
 s6c:C_pool_effect_dagger_tight_D4__rest:m,-10.5,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,9
 s6c:C_pool_effect_dagger_tight_D4__rest:ms,-10.5,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,9
 s6c:C_pool_effect_dagger_tight_D4__rest:ci,"[-13.8,-7.3]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,9
 s6c:C_pool_effect_dagger_tight_D4__rest:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,9
-s6c:C_pool_effect_dagger_tight_D4__rest:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),9
+s6c:C_pool_effect_dagger_tight_D4__rest:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),38
 s6c:C_DiD_uniform_minus_bridge:m,-16.3,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,10
 s6c:C_DiD_uniform_minus_bridge:ms,-16.3,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,10
 s6c:C_DiD_uniform_minus_bridge:ci,"[-19.7,-13.1]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,10
 s6c:C_DiD_uniform_minus_bridge:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,10
-s6c:C_DiD_uniform_minus_bridge:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),10
+s6c:C_DiD_uniform_minus_bridge:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),39
 s6c:C_D4uniform_minus_teacher:m,-13.3,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,11
 s6c:C_D4uniform_minus_teacher:ms,-13.3,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,11
 s6c:C_D4uniform_minus_teacher:ci,"[-15.9,-10.7]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,11
 s6c:C_D4uniform_minus_teacher:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,11
-s6c:C_D4uniform_minus_teacher:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),11
+s6c:C_D4uniform_minus_teacher:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),40
 s6c:C_D4uniform_minus_teacher__rest:m,-14.1,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,12
 s6c:C_D4uniform_minus_teacher__rest:ms,-14.1,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,12
 s6c:C_D4uniform_minus_teacher__rest:ci,"[-16.9,-11.4]",mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,12
 s6c:C_D4uniform_minus_teacher__rest:n,20,mlj_s6_r_mlj_s6_C_analysis_contrasts.csv,12
-s6c:C_D4uniform_minus_teacher__rest:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),12
+s6c:C_D4uniform_minus_teacher__rest:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s6_r_mlj_s6_C_analysis_contrasts.csv),41
 s6cl:dagger_tight_D4:m,58.4,mlj_s6_r_mlj_s6_C_analysis_levels.csv,2
 s6cl:dagger_tight_D4:ms,+58.4,mlj_s6_r_mlj_s6_C_analysis_levels.csv,2
 s6cl:dagger_tight_D4:ci,"[55.4,61.4]",mlj_s6_r_mlj_s6_C_analysis_levels.csv,2
@@ -7803,241 +7803,241 @@ fambc:deg/extended_ba:floor,0,mlj_s5_r_mlj_s5_famb_analysis_cells.csv,15
 realb:transfer_bench_1x/wgreedy_K6/own:m,-25.7,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,2
 realb:transfer_bench_1x/wgreedy_K6/own:am,25.7,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,2
 realb:transfer_bench_1x/wgreedy_K6/own:ci,"[-56.6,1.4]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,2
-realb:transfer_bench_1x/wgreedy_K6/own:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),2
+realb:transfer_bench_1x/wgreedy_K6/own:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),48
 realb:transfer_bench_1x/wgreedy_K6/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,2
 realb:transfer_bench_1x/wgreedy_K6/own:p,0.312,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,2
 realb:transfer_bench_1x/wgreedy_K6/deg:m,-42.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,3
 realb:transfer_bench_1x/wgreedy_K6/deg:am,42.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,3
 realb:transfer_bench_1x/wgreedy_K6/deg:ci,"[-72.1,0.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,3
-realb:transfer_bench_1x/wgreedy_K6/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),3
+realb:transfer_bench_1x/wgreedy_K6/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),49
 realb:transfer_bench_1x/wgreedy_K6/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,3
 realb:transfer_bench_1x/wgreedy_K6/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,3
 realb:transfer_bench_1x/wgreedy_K32/own:m,-59.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,4
 realb:transfer_bench_1x/wgreedy_K32/own:am,59.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,4
 realb:transfer_bench_1x/wgreedy_K32/own:ci,"[-74.7,-47.6]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,4
-realb:transfer_bench_1x/wgreedy_K32/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),4
+realb:transfer_bench_1x/wgreedy_K32/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),50
 realb:transfer_bench_1x/wgreedy_K32/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,4
 realb:transfer_bench_1x/wgreedy_K32/own:p,0.0625,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,4
 realb:transfer_bench_1x/wgreedy_K32/deg:m,-58.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,5
 realb:transfer_bench_1x/wgreedy_K32/deg:am,58.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,5
 realb:transfer_bench_1x/wgreedy_K32/deg:ci,"[-89.3,-25.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,5
-realb:transfer_bench_1x/wgreedy_K32/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),5
+realb:transfer_bench_1x/wgreedy_K32/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),51
 realb:transfer_bench_1x/wgreedy_K32/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,5
 realb:transfer_bench_1x/wgreedy_K32/deg:p,0.25,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,5
 realb:transfer_bench_1x/random/own:m,9.7,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,6
 realb:transfer_bench_1x/random/own:am,9.7,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,6
 realb:transfer_bench_1x/random/own:ci,"[-1.2,23.3]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,6
-realb:transfer_bench_1x/random/own:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),6
+realb:transfer_bench_1x/random/own:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),52
 realb:transfer_bench_1x/random/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,6
 realb:transfer_bench_1x/random/own:p,0.25,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,6
 realb:transfer_bench_1x/random/deg:m,7.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,7
 realb:transfer_bench_1x/random/deg:am,7.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,7
 realb:transfer_bench_1x/random/deg:ci,"[-1.7,20.4]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,7
-realb:transfer_bench_1x/random/deg:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),7
+realb:transfer_bench_1x/random/deg:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),53
 realb:transfer_bench_1x/random/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,7
 realb:transfer_bench_1x/random/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,7
 realb:transfer_bench_1x/teacher_wl1_K8/own:m,-27.9,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,8
 realb:transfer_bench_1x/teacher_wl1_K8/own:am,27.9,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,8
 realb:transfer_bench_1x/teacher_wl1_K8/own:ci,"[-59.2,-2.2]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,8
-realb:transfer_bench_1x/teacher_wl1_K8/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),8
+realb:transfer_bench_1x/teacher_wl1_K8/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),54
 realb:transfer_bench_1x/teacher_wl1_K8/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,8
 realb:transfer_bench_1x/teacher_wl1_K8/own:p,0.0625,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,8
 realb:transfer_bench_1x/teacher_wl1_K8/deg:m,-45.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,9
 realb:transfer_bench_1x/teacher_wl1_K8/deg:am,45.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,9
 realb:transfer_bench_1x/teacher_wl1_K8/deg:ci,"[-83.6,0.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,9
-realb:transfer_bench_1x/teacher_wl1_K8/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),9
+realb:transfer_bench_1x/teacher_wl1_K8/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),55
 realb:transfer_bench_1x/teacher_wl1_K8/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,9
 realb:transfer_bench_1x/teacher_wl1_K8/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,9
 realb:transfer_bench_D4/wgreedy_K6/own:m,-17.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,10
 realb:transfer_bench_D4/wgreedy_K6/own:am,17.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,10
 realb:transfer_bench_D4/wgreedy_K6/own:ci,"[-46.4,6.9]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,10
-realb:transfer_bench_D4/wgreedy_K6/own:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),10
+realb:transfer_bench_D4/wgreedy_K6/own:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),56
 realb:transfer_bench_D4/wgreedy_K6/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,10
 realb:transfer_bench_D4/wgreedy_K6/own:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,10
 realb:transfer_bench_D4/wgreedy_K6/deg:m,-37.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,11
 realb:transfer_bench_D4/wgreedy_K6/deg:am,37.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,11
 realb:transfer_bench_D4/wgreedy_K6/deg:ci,"[-75.3,0.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,11
-realb:transfer_bench_D4/wgreedy_K6/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),11
+realb:transfer_bench_D4/wgreedy_K6/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),57
 realb:transfer_bench_D4/wgreedy_K6/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,11
 realb:transfer_bench_D4/wgreedy_K6/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,11
 realb:transfer_bench_D4/wgreedy_K32/own:m,-51.6,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,12
 realb:transfer_bench_D4/wgreedy_K32/own:am,51.6,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,12
 realb:transfer_bench_D4/wgreedy_K32/own:ci,"[-66.5,-40.5]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,12
-realb:transfer_bench_D4/wgreedy_K32/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),12
+realb:transfer_bench_D4/wgreedy_K32/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),58
 realb:transfer_bench_D4/wgreedy_K32/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,12
 realb:transfer_bench_D4/wgreedy_K32/own:p,0.0625,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,12
 realb:transfer_bench_D4/wgreedy_K32/deg:m,-53.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,13
 realb:transfer_bench_D4/wgreedy_K32/deg:am,53.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,13
 realb:transfer_bench_D4/wgreedy_K32/deg:ci,"[-93.6,-24.4]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,13
-realb:transfer_bench_D4/wgreedy_K32/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),13
+realb:transfer_bench_D4/wgreedy_K32/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),59
 realb:transfer_bench_D4/wgreedy_K32/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,13
 realb:transfer_bench_D4/wgreedy_K32/deg:p,0.25,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,13
 realb:transfer_bench_D4/random/own:m,17.6,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,14
 realb:transfer_bench_D4/random/own:am,17.6,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,14
 realb:transfer_bench_D4/random/own:ci,"[4.7,32.6]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,14
-realb:transfer_bench_D4/random/own:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),14
+realb:transfer_bench_D4/random/own:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),60
 realb:transfer_bench_D4/random/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,14
 realb:transfer_bench_D4/random/own:p,0.0625,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,14
 realb:transfer_bench_D4/random/deg:m,12.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,15
 realb:transfer_bench_D4/random/deg:am,12.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,15
 realb:transfer_bench_D4/random/deg:ci,"[-4.3,39.3]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,15
-realb:transfer_bench_D4/random/deg:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),15
+realb:transfer_bench_D4/random/deg:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),61
 realb:transfer_bench_D4/random/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,15
 realb:transfer_bench_D4/random/deg:p,1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,15
 realb:transfer_bench_D4/teacher_wl1_K8/own:m,-20.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,16
 realb:transfer_bench_D4/teacher_wl1_K8/own:am,20.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,16
 realb:transfer_bench_D4/teacher_wl1_K8/own:ci,"[-48.8,3.2]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,16
-realb:transfer_bench_D4/teacher_wl1_K8/own:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),16
+realb:transfer_bench_D4/teacher_wl1_K8/own:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),62
 realb:transfer_bench_D4/teacher_wl1_K8/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,16
 realb:transfer_bench_D4/teacher_wl1_K8/own:p,0.312,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,16
 realb:transfer_bench_D4/teacher_wl1_K8/deg:m,-40.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,17
 realb:transfer_bench_D4/teacher_wl1_K8/deg:am,40.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,17
 realb:transfer_bench_D4/teacher_wl1_K8/deg:ci,"[-87.6,0.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,17
-realb:transfer_bench_D4/teacher_wl1_K8/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),17
+realb:transfer_bench_D4/teacher_wl1_K8/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),63
 realb:transfer_bench_D4/teacher_wl1_K8/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,17
 realb:transfer_bench_D4/teacher_wl1_K8/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,17
 realb:transfer_fam_own_1x/wgreedy_K6/own:m,-28.3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,18
 realb:transfer_fam_own_1x/wgreedy_K6/own:am,28.3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,18
 realb:transfer_fam_own_1x/wgreedy_K6/own:ci,"[-56.7,-3.4]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,18
-realb:transfer_fam_own_1x/wgreedy_K6/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),18
+realb:transfer_fam_own_1x/wgreedy_K6/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),64
 realb:transfer_fam_own_1x/wgreedy_K6/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,18
 realb:transfer_fam_own_1x/wgreedy_K6/own:p,0.0625,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,18
 realb:transfer_fam_own_1x/wgreedy_K6/deg:m,-44.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,19
 realb:transfer_fam_own_1x/wgreedy_K6/deg:am,44.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,19
 realb:transfer_fam_own_1x/wgreedy_K6/deg:ci,"[-72.5,0.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,19
-realb:transfer_fam_own_1x/wgreedy_K6/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),19
+realb:transfer_fam_own_1x/wgreedy_K6/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),65
 realb:transfer_fam_own_1x/wgreedy_K6/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,19
 realb:transfer_fam_own_1x/wgreedy_K6/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,19
 realb:transfer_fam_own_1x/wgreedy_K32/own:m,-62.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,20
 realb:transfer_fam_own_1x/wgreedy_K32/own:am,62.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,20
 realb:transfer_fam_own_1x/wgreedy_K32/own:ci,"[-76.0,-50.2]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,20
-realb:transfer_fam_own_1x/wgreedy_K32/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),20
+realb:transfer_fam_own_1x/wgreedy_K32/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),66
 realb:transfer_fam_own_1x/wgreedy_K32/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,20
 realb:transfer_fam_own_1x/wgreedy_K32/own:p,0.0625,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,20
 realb:transfer_fam_own_1x/wgreedy_K32/deg:m,-60.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,21
 realb:transfer_fam_own_1x/wgreedy_K32/deg:am,60.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,21
 realb:transfer_fam_own_1x/wgreedy_K32/deg:ci,"[-87.9,-25.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,21
-realb:transfer_fam_own_1x/wgreedy_K32/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),21
+realb:transfer_fam_own_1x/wgreedy_K32/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),67
 realb:transfer_fam_own_1x/wgreedy_K32/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,21
 realb:transfer_fam_own_1x/wgreedy_K32/deg:p,0.25,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,21
 realb:transfer_fam_own_1x/random/own:m,7.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,22
 realb:transfer_fam_own_1x/random/own:am,7.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,22
 realb:transfer_fam_own_1x/random/own:ci,"[-1.7,18.5]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,22
-realb:transfer_fam_own_1x/random/own:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),22
+realb:transfer_fam_own_1x/random/own:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),68
 realb:transfer_fam_own_1x/random/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,22
 realb:transfer_fam_own_1x/random/own:p,0.375,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,22
 realb:transfer_fam_own_1x/random/deg:m,5.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,23
 realb:transfer_fam_own_1x/random/deg:am,5.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,23
 realb:transfer_fam_own_1x/random/deg:ci,"[-1.5,13.5]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,23
-realb:transfer_fam_own_1x/random/deg:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),23
+realb:transfer_fam_own_1x/random/deg:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),69
 realb:transfer_fam_own_1x/random/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,23
 realb:transfer_fam_own_1x/random/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,23
 realb:transfer_fam_own_1x/teacher_wl1_K8/own:m,-30.6,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,24
 realb:transfer_fam_own_1x/teacher_wl1_K8/own:am,30.6,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,24
 realb:transfer_fam_own_1x/teacher_wl1_K8/own:ci,"[-59.1,-6.7]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,24
-realb:transfer_fam_own_1x/teacher_wl1_K8/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),24
+realb:transfer_fam_own_1x/teacher_wl1_K8/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),70
 realb:transfer_fam_own_1x/teacher_wl1_K8/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,24
 realb:transfer_fam_own_1x/teacher_wl1_K8/own:p,0.0625,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,24
 realb:transfer_fam_own_1x/teacher_wl1_K8/deg:m,-47.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,25
 realb:transfer_fam_own_1x/teacher_wl1_K8/deg:am,47.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,25
 realb:transfer_fam_own_1x/teacher_wl1_K8/deg:ci,"[-82.1,0.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,25
-realb:transfer_fam_own_1x/teacher_wl1_K8/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),25
+realb:transfer_fam_own_1x/teacher_wl1_K8/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),71
 realb:transfer_fam_own_1x/teacher_wl1_K8/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,25
 realb:transfer_fam_own_1x/teacher_wl1_K8/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,25
 realb:transfer_famb_D4/wgreedy_K6/own:m,-23.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,26
 realb:transfer_famb_D4/wgreedy_K6/own:am,23.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,26
 realb:transfer_famb_D4/wgreedy_K6/own:ci,"[-55.8,4.8]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,26
-realb:transfer_famb_D4/wgreedy_K6/own:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),26
+realb:transfer_famb_D4/wgreedy_K6/own:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),72
 realb:transfer_famb_D4/wgreedy_K6/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,26
 realb:transfer_famb_D4/wgreedy_K6/own:p,0.438,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,26
 realb:transfer_famb_D4/wgreedy_K6/deg:m,-47.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,27
 realb:transfer_famb_D4/wgreedy_K6/deg:am,47.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,27
 realb:transfer_famb_D4/wgreedy_K6/deg:ci,"[-79.9,0.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,27
-realb:transfer_famb_D4/wgreedy_K6/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),27
+realb:transfer_famb_D4/wgreedy_K6/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),73
 realb:transfer_famb_D4/wgreedy_K6/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,27
 realb:transfer_famb_D4/wgreedy_K6/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,27
 realb:transfer_famb_D4/wgreedy_K32/own:m,-57.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,28
 realb:transfer_famb_D4/wgreedy_K32/own:am,57.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,28
 realb:transfer_famb_D4/wgreedy_K32/own:ci,"[-73.2,-45.3]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,28
-realb:transfer_famb_D4/wgreedy_K32/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),28
+realb:transfer_famb_D4/wgreedy_K32/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),74
 realb:transfer_famb_D4/wgreedy_K32/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,28
 realb:transfer_famb_D4/wgreedy_K32/own:p,0.0625,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,28
 realb:transfer_famb_D4/wgreedy_K32/deg:m,-63.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,29
 realb:transfer_famb_D4/wgreedy_K32/deg:am,63.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,29
 realb:transfer_famb_D4/wgreedy_K32/deg:ci,"[-98.3,-25.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,29
-realb:transfer_famb_D4/wgreedy_K32/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),29
+realb:transfer_famb_D4/wgreedy_K32/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),75
 realb:transfer_famb_D4/wgreedy_K32/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,29
 realb:transfer_famb_D4/wgreedy_K32/deg:p,0.25,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,29
 realb:transfer_famb_D4/random/own:m,11.7,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,30
 realb:transfer_famb_D4/random/own:am,11.7,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,30
 realb:transfer_famb_D4/random/own:ci,"[-0.5,27.3]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,30
-realb:transfer_famb_D4/random/own:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),30
+realb:transfer_famb_D4/random/own:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),76
 realb:transfer_famb_D4/random/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,30
 realb:transfer_famb_D4/random/own:p,0.25,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,30
 realb:transfer_famb_D4/random/deg:m,2.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,31
 realb:transfer_famb_D4/random/deg:am,2.4,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,31
 realb:transfer_famb_D4/random/deg:ci,"[-7.8,14.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,31
-realb:transfer_famb_D4/random/deg:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),31
+realb:transfer_famb_D4/random/deg:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),77
 realb:transfer_famb_D4/random/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,31
 realb:transfer_famb_D4/random/deg:p,1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,31
 realb:transfer_famb_D4/teacher_wl1_K8/own:m,-26.0,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,32
 realb:transfer_famb_D4/teacher_wl1_K8/own:am,26.0,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,32
 realb:transfer_famb_D4/teacher_wl1_K8/own:ci,"[-58.0,1.2]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,32
-realb:transfer_famb_D4/teacher_wl1_K8/own:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),32
+realb:transfer_famb_D4/teacher_wl1_K8/own:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),78
 realb:transfer_famb_D4/teacher_wl1_K8/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,32
 realb:transfer_famb_D4/teacher_wl1_K8/own:p,0.312,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,32
 realb:transfer_famb_D4/teacher_wl1_K8/deg:m,-50.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,33
 realb:transfer_famb_D4/teacher_wl1_K8/deg:am,50.1,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,33
 realb:transfer_famb_D4/teacher_wl1_K8/deg:ci,"[-91.9,0.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,33
-realb:transfer_famb_D4/teacher_wl1_K8/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),33
+realb:transfer_famb_D4/teacher_wl1_K8/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),79
 realb:transfer_famb_D4/teacher_wl1_K8/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,33
 realb:transfer_famb_D4/teacher_wl1_K8/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,33
 realb:own_dagger_1x/wgreedy_K6/own:m,-10.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,34
 realb:own_dagger_1x/wgreedy_K6/own:am,10.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,34
 realb:own_dagger_1x/wgreedy_K6/own:ci,"[-32.5,9.3]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,34
-realb:own_dagger_1x/wgreedy_K6/own:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),34
+realb:own_dagger_1x/wgreedy_K6/own:np,3,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),80
 realb:own_dagger_1x/wgreedy_K6/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,34
 realb:own_dagger_1x/wgreedy_K6/own:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,34
 realb:own_dagger_1x/wgreedy_K6/deg:m,-25.0,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,35
 realb:own_dagger_1x/wgreedy_K6/deg:am,25.0,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,35
 realb:own_dagger_1x/wgreedy_K6/deg:ci,"[-55.0,0.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,35
-realb:own_dagger_1x/wgreedy_K6/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),35
+realb:own_dagger_1x/wgreedy_K6/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),81
 realb:own_dagger_1x/wgreedy_K6/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,35
 realb:own_dagger_1x/wgreedy_K6/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,35
 realb:own_dagger_1x/wgreedy_K32/own:m,-41.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,36
 realb:own_dagger_1x/wgreedy_K32/own:am,41.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,36
 realb:own_dagger_1x/wgreedy_K32/own:ci,"[-49.8,-33.5]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,36
-realb:own_dagger_1x/wgreedy_K32/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),36
+realb:own_dagger_1x/wgreedy_K32/own:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),82
 realb:own_dagger_1x/wgreedy_K32/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,36
 realb:own_dagger_1x/wgreedy_K32/own:p,0.0625,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,36
 realb:own_dagger_1x/wgreedy_K32/deg:m,-40.6,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,37
 realb:own_dagger_1x/wgreedy_K32/deg:am,40.6,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,37
 realb:own_dagger_1x/wgreedy_K32/deg:ci,"[-63.1,-19.2]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,37
-realb:own_dagger_1x/wgreedy_K32/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),37
+realb:own_dagger_1x/wgreedy_K32/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),83
 realb:own_dagger_1x/wgreedy_K32/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,37
 realb:own_dagger_1x/wgreedy_K32/deg:p,0.25,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,37
 realb:own_dagger_1x/random/own:m,23.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,38
 realb:own_dagger_1x/random/own:am,23.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,38
 realb:own_dagger_1x/random/own:ci,"[8.2,41.3]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,38
-realb:own_dagger_1x/random/own:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),38
+realb:own_dagger_1x/random/own:np,5,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),84
 realb:own_dagger_1x/random/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,38
 realb:own_dagger_1x/random/own:p,0.0625,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,38
 realb:own_dagger_1x/random/deg:m,22.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,39
 realb:own_dagger_1x/random/deg:am,22.8,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,39
 realb:own_dagger_1x/random/deg:ci,"[0.0,48.1]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,39
-realb:own_dagger_1x/random/deg:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),39
+realb:own_dagger_1x/random/deg:np,2,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),85
 realb:own_dagger_1x/random/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,39
 realb:own_dagger_1x/random/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,39
 realb:own_dagger_1x/teacher_wl1_K8/own:m,-13.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,40
 realb:own_dagger_1x/teacher_wl1_K8/own:am,13.2,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,40
 realb:own_dagger_1x/teacher_wl1_K8/own:ci,"[-30.0,2.5]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,40
-realb:own_dagger_1x/teacher_wl1_K8/own:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),40
+realb:own_dagger_1x/teacher_wl1_K8/own:np,1,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),86
 realb:own_dagger_1x/teacher_wl1_K8/own:nn,5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,40
 realb:own_dagger_1x/teacher_wl1_K8/own:p,0.312,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,40
 realb:own_dagger_1x/teacher_wl1_K8/deg:m,-30.0,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,41
 realb:own_dagger_1x/teacher_wl1_K8/deg:am,30.0,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,41
 realb:own_dagger_1x/teacher_wl1_K8/deg:ci,"[-56.7,0.0]",mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,41
-realb:own_dagger_1x/teacher_wl1_K8/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),41
+realb:own_dagger_1x/teacher_wl1_K8/deg:np,0,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s5_r_mlj_s5_realb_analysis_pooled.csv),87
 realb:own_dagger_1x/teacher_wl1_K8/deg:nn,3,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,41
 realb:own_dagger_1x/teacher_wl1_K8/deg:p,0.5,mlj_s5_r_mlj_s5_realb_analysis_pooled.csv,41
 realbc:dolphins_own_transfer_bench_1x_minus_wgreedy_K6:m,-0.4,mlj_s5_r_mlj_s5_realb_analysis_contrasts.csv,2
@@ -20210,52 +20210,52 @@ chance:B4_random_top1:tied,9,mlj_s2_r_mlj_s2_b4_top1_chance.csv,22
 c1:C1_Dlocal:m,5.9,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,2
 c1:C1_Dlocal:ms,+5.9,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,2
 c1:C1_Dlocal:ci,"[3.9,7.7]",mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,2
-c1:C1_Dlocal:np,17,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),2
+c1:C1_Dlocal:np,17,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),88
 c1:C1_Dlocal:n,20,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,2
 c1:C1_Dglobal:m,3.4,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,3
 c1:C1_Dglobal:ms,+3.4,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,3
 c1:C1_Dglobal:ci,"[2.1,4.6]",mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,3
-c1:C1_Dglobal:np,18,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),3
+c1:C1_Dglobal:np,18,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),89
 c1:C1_Dglobal:n,20,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,3
 c1:C1_Dglobal_minus_Dlocal:m,-2.5,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,4
 c1:C1_Dglobal_minus_Dlocal:ms,-2.5,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,4
 c1:C1_Dglobal_minus_Dlocal:ci,"[-4.9,-0.1]",mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,4
-c1:C1_Dglobal_minus_Dlocal:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),4
+c1:C1_Dglobal_minus_Dlocal:np,7,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),90
 c1:C1_Dglobal_minus_Dlocal:n,20,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,4
 c1:C1_S3_ell_minus_S2:m,0.4,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,5
 c1:C1_S3_ell_minus_S2:ms,+0.4,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,5
 c1:C1_S3_ell_minus_S2:ci,"[-1.5,2.3]",mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,5
-c1:C1_S3_ell_minus_S2:np,10,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),5
+c1:C1_S3_ell_minus_S2:np,10,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),91
 c1:C1_S3_ell_minus_S2:n,20,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,5
 c1:C1_S3_Q_minus_S2:m,0.7,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,6
 c1:C1_S3_Q_minus_S2:ms,+0.7,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,6
 c1:C1_S3_Q_minus_S2:ci,"[-1.6,3.3]",mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,6
-c1:C1_S3_Q_minus_S2:np,9,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),6
+c1:C1_S3_Q_minus_S2:np,9,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),92
 c1:C1_S3_Q_minus_S2:n,20,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,6
 c1:C1_S3_lam_minus_S2:m,4.6,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,7
 c1:C1_S3_lam_minus_S2:ms,+4.6,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,7
 c1:C1_S3_lam_minus_S2:ci,"[2.2,7.3]",mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,7
-c1:C1_S3_lam_minus_S2:np,14,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),7
+c1:C1_S3_lam_minus_S2:np,14,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),93
 c1:C1_S3_lam_minus_S2:n,20,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,7
 c1:C1_S1_minus_S0:m,7.5,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,8
 c1:C1_S1_minus_S0:ms,+7.5,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,8
 c1:C1_S1_minus_S0:ci,"[3.2,11.3]",mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,8
-c1:C1_S1_minus_S0:np,14,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),8
+c1:C1_S1_minus_S0:np,14,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),94
 c1:C1_S1_minus_S0:n,20,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,8
 c1:C1_S2_minus_S1:m,4.3,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,9
 c1:C1_S2_minus_S1:ms,+4.3,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,9
 c1:C1_S2_minus_S1:ci,"[2.4,6.1]",mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,9
-c1:C1_S2_minus_S1:np,16,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),9
+c1:C1_S2_minus_S1:np,16,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),95
 c1:C1_S2_minus_S1:n,20,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,9
 c1:C1_Wgreedy_minus_S4:m,11.9,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,10
 c1:C1_Wgreedy_minus_S4:ms,+11.9,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,10
 c1:C1_Wgreedy_minus_S4:ci,"[7.6,17.1]",mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,10
-c1:C1_Wgreedy_minus_S4:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),10
+c1:C1_Wgreedy_minus_S4:np,19,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),96
 c1:C1_Wgreedy_minus_S4:n,20,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,10
 c1:C1_S4_minus_S0:m,18.5,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,11
 c1:C1_S4_minus_S0:ms,+18.5,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,11
 c1:C1_S4_minus_S0:ci,"[14.3,22.4]",mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,11
-c1:C1_S4_minus_S0:np,18,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),11
+c1:C1_S4_minus_S0:np,18,mlj_s7_r_mlj_s7_exactsigns_s5.csv (exact ties; mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv),97
 c1:C1_S4_minus_S0:n,20,mlj_s2_r_mlj_s2_c1_analysis_contrasts.csv,11
 router:u1.0:save,86,exp_d5_30_uni_summary.csv,2
 router:u1.0:dsat,-1.7,exp_d5_30_uni_summary.csv,2

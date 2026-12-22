@@ -419,24 +419,24 @@ def main():
 
     fx = 'mlj_s7_r_mlj_s7_exactsigns_s5.csv'
     pos = {k: i for i, (k, _, _, _) in enumerate(keys)}
-    for r in src(fx):
+    for xrow, r in enumerate(src(fx), start=2):
         k = f"{r['group']}:{r['rid']}:{r['field']}"
         if k not in out:
             continue
         if out[k] != fmt(r['stored_n_pos'], 'd') or GROUPS[r['group']][0] != r['source']:
             raise SystemExit(f'{fx}: {k} stored count {r["stored_n_pos"]} / source {r["source"]} does not match {out[k]}')
         out[k] = fmt(r['n_pos'], 'd')
-        i = pos[k]; keys[i] = (k, out[k], fx + ' (exact ties; ' + r['source'] + ')', keys[i][3])
+        i = pos[k]; keys[i] = (k, out[k], fx + ' (exact ties; ' + r['source'] + ')', xrow)
 
     fx4 = 'mlj_s7_r_mlj_s7_exactsigns_s4.csv'
-    for r in src(fx4):
+    for xrow, r in enumerate(src(fx4), start=2):
         k = f"gen:{r['id']}:np"
         if r['experiment'] != 'gen' or k not in out:
             continue
         if out[k] != fmt(r['stored_n_pos'], 'd'):
             raise SystemExit(f'{fx4}: {k} stored count {r["stored_n_pos"]} does not match {out[k]}')
         out[k] = fmt(r['n_pos'], 'd')
-        i = pos[k]; keys[i] = (k, out[k], fx4 + ' (exact ties; ' + GROUPS['gen'][0] + ')', keys[i][3])
+        i = pos[k]; keys[i] = (k, out[k], fx4 + ' (exact ties; ' + GROUPS['gen'][0] + ')', xrow)
 
     exact = {}
     for r in rows_of(RES / fx4):
