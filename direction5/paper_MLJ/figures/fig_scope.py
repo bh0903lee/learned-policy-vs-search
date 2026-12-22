@@ -73,7 +73,7 @@ def groups_a():
          sig(-fd["ci_hi"], -fd["ci_lo"], False), False),
         ("$\\varepsilon\\propto\\sigma$ retr.", lev(la, "wgreedy_K6"), lev(la, "dagger_tight_D4"),
          sig(sa["t_lo"], sa["t_hi"], False), False),
-        ("unif. pool retr.", lev(lc, "wgreedy_K6"), lev(lc, "dagger_tight_D4"), sig(sc["t_lo"], sc["t_hi"], False), False)])]
+        ("unif. retr.", lev(lc, "wgreedy_K6"), lev(lc, "dagger_tight_D4"), sig(sc["t_lo"], sc["t_hi"], False), False)])]
     rob = csv("mlj_s5x_r_mlj_s5x_rob_analysis_decisions.csv")
     rl = csv("mlj_s5x_r_mlj_s5x_rob_analysis_levels.csv"); rl["cell"] = rl["cell"].astype(str)
     for view, head, lab in (("profile", "Tolerance profile", lambda c: PROFILE[c]),
@@ -222,7 +222,7 @@ def main():
     heads += draw((axb,), gb, xsb, spansb, xlimb, head_shift={"Networks, deg.": 1.2})
     axb.set_yticks([0, 50, 100])
     note = axb.text(1.0, 0.5, f"{nfloor} cells\nbelow 5%\nnot drawn", transform=offset_copy(axb.transAxes, fig=fig, x=-3, units="points"),
-                    ha="right", va="center", fontsize=FS_T, color=S.GREY, linespacing=1.1)
+                    ha="right", va="center", fontsize=FS_T, color=S.MUTED, linespacing=1.1)
     for ax in (axu, axl, axb):
         ax.tick_params(axis="y", pad=2)
     ylab = fig.text(7.0 * pt / W, yb(0.5 * (b_bot + a_lo_bot + a_lo_h + a_gap + a_up_h)), "Twelve-band mean satisfaction (%)",
