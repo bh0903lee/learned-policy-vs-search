@@ -192,17 +192,20 @@ def check_overlap(fig, texts):
             assert not bb[i][1].overlaps(bb[j][1]), ("text overlap", bb[i][0], bb[j][0])
 
 
+KEY_H = 12.0
+
+
 def main():
     S.use()
     ga = groups_a()
     gb, nfloor, ncell = groups_b()
-    W, H = S.W_FULL, 0.60 * S.W_FULL
+    W, H = S.W_FULL, 0.60 * S.W_FULL + KEY_H / 72.0
     fig = plt.figure(figsize=(W, H))
     pt = 1.0 / 72.0
     L, RGT = 33 * pt / W, 1.0 - 3 * pt / W
     Hp = H * 72
-    b_bot, b_h = 40.0, 46.0
-    a_lo_bot, a_lo_h, a_gap, a_up_h = 136.0, 10.0, 3.0, 47.0
+    b_bot, b_h = 40.0 + KEY_H, 46.0
+    a_lo_bot, a_lo_h, a_gap, a_up_h = 136.0 + KEY_H, 10.0, 3.0, 47.0
     yb = lambda v: v / Hp
     axb = fig.add_axes([L, yb(b_bot), RGT - L, yb(b_h)])
     axl = fig.add_axes([L, yb(a_lo_bot), RGT - L, yb(a_lo_h)])
@@ -230,16 +233,23 @@ def main():
     h = [Line2D([], [], color=CW, marker=MW, ms=3.6, lw=0, label="$W$-greedy, $K$ = 6"),
          Line2D([], [], color=CD, marker=MD, ms=3.6, lw=0, label="tight DAgger, D4"),
          (Line2D([], [], color=S.GREY, marker=MW, ms=3.6, lw=0), Line2D([], [], color=S.GREY, marker=MD, ms=3.6, lw=0)),
-         Line2D([], [], color=S.INK, marker="*", ms=5.6, lw=0, mew=0.6),
-         Line2D([], [], color=S.INK, marker="*", mfc="white", ms=5.6, lw=0, mew=0.6)]
+        ]
     from matplotlib.legend_handler import HandlerTuple
-    leg = fig.legend(handles=h, labels=[h[0].get_label(), h[1].get_label(), "floor cell", "adjusted", "nominal: difference ≠ 0"],
-                     loc="upper right", bbox_to_anchor=(RGT, 1.0), ncol=5, fontsize=S.FS_X, handlelength=1.1,
+    leg = fig.legend(handles=h, labels=[h[0].get_label(), h[1].get_label(), "floor cell"],
+                     loc="upper right", bbox_to_anchor=(RGT, 1.0), ncol=3, fontsize=S.FS_X, handlelength=1.1,
                      handletextpad=0.25, columnspacing=1.0, borderpad=0.1, borderaxespad=0.0,
                      handler_map={tuple: HandlerTuple(ndivide=None, pad=0.3)})
+    hk = [Line2D([], [], color=S.INK, marker="|", ms=7.0, lw=0, mew=0.7),
+          Line2D([], [], color=S.INK, marker="*", ms=5.6, lw=0, mew=0.6),
+          Line2D([], [], color=S.INK, marker="*", mfc="white", ms=5.6, lw=0, mew=0.6)]
+    key = fig.legend(handles=hk, labels=["95% interval over seeds", "adjusted", "nominal: paired difference excludes zero"],
+                     loc="lower left", bbox_to_anchor=(L, 1.0 / Hp), ncol=3, fontsize=S.FS_X, handlelength=1.1,
+                     handletextpad=0.25, columnspacing=1.0, borderpad=0.1, borderaxespad=0.0)
     fig.canvas.draw()
     rr = fig.canvas.get_renderer()
     lb = leg.get_window_extent(rr)
+    kb = key.get_window_extent(rr)
+    assert kb.x1 <= fig.bbox.x1 and kb.y1 < axb.get_tightbbox(rr).y0, "key overflows or touches panel b labels"
     for t in heads + [pa]:
         assert not lb.overlaps(t.get_window_extent(rr)), ("legend overlaps", t.get_text())
     na = sum(len(g) for _, g in ga)

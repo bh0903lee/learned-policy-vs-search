@@ -47,9 +47,13 @@ def quadrant():
         ax.text(250, yl, name.get(n, n), fontsize=S.FS_X, va="center")
     ax.annotate("random", d["random"], xytext=(-12, 13), textcoords="offset points", fontsize=S.FS_X, ha="left",
                 arrowprops=dict(arrowstyle="-", color=S.LINE, lw=0.5, shrinkA=0.5, shrinkB=3), zorder=2)
-    for n, off, ha in (("greedy", (-4, 4), "right"), ("beam", (0, -9), "center"),
+    for n, off, ha in (("greedy", (-4, 4), "right"),
                        ("value", (-5, -7), "right"), ("value$_{\\mathrm{PE}}$", (5, 2), "left")):
         ax.annotate(n, d[n], xytext=off, textcoords="offset points", fontsize=S.FS_X, ha=ha)
+    ax.text(np.sqrt(110 * gx), 0.5 * (gy + 95), "lower cost, at least\ngreedy's satisfaction", ha="center", va="center",
+            fontsize=S.FS_X, color=S.MUTED, linespacing=1.05)
+    ax.annotate("beam\n(computed)", d["beam"], xytext=(-6, 0), textcoords="offset points", fontsize=S.FS_X,
+                ha="right", va="center", linespacing=1.05)
     ax.set_xscale("log"); ax.set_xlim(110, 5200); ax.set_ylim(0, 95)
     ax.set_xticks([150, 300, 600, 1200, 2400, 4800]); ax.set_xticklabels([150, 300, 600, 1200, 2400, 4800])
     ax.minorticks_off()
@@ -98,6 +102,9 @@ def warmstart():
     b.barh(yi + w / 2, m["own"], w, xerr=se["own"], color=BLUE, error_kw=ek, label="own-degree start graph")
     b.barh(yi - w / 2, m["ws"], w, xerr=se["ws"], color=S.LINE, error_kw=ek, label="WS start graph (benchmark)")
     b.set_yticks(yi); b.set_yticklabels(order, fontsize=S.FS_X); b.tick_params(axis="y", length=0)
+    yz = yi[list(order).index("dolphins")]
+    assert m.loc["dolphins"].max() == 0 and m.loc["C. elegans neural"].max() == 0
+    b.text(100, yz + 0.5, "absent bars: 0%", ha="right", va="center", fontsize=S.FS_X, color=S.MUTED)
     b.set_xlim(0, 105); b.set_xlabel("Greedy satisfaction at $u$=0.4 (%)", x=0.18)
     b.legend(loc="upper center", bbox_to_anchor=(0.0, -0.27), ncol=1, fontsize=S.FS_X)
     S.panel(b, "b", "own-degree start graphs", dx=-0.275 * S.W_FULL * 72)

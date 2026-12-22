@@ -184,11 +184,12 @@ def main():
     for ax, info, col, lab in ((axb, ig, BLUE, "$W$-greedy"), (axc, idg, VERM, "tight DAgger")):
         ax.set_aspect("auto")
         ax.text(0.0, -1.13, f"{lab}, step {info['step']}", ha="center", va="top", fontsize=8, color=col)
-    leg = [Line2D([0], [0], color=INK, lw=0.8, ls=(0, (2.2, 1.2)), label="removed"),
+    leg = [Line2D([0], [0], color=FAINT, lw=1.4, label="unchanged"),
+           Line2D([0], [0], color=INK, lw=0.8, ls=(0, (2.2, 1.2)), label="removed"),
            Line2D([0], [0], color=ADD, lw=1.0, label="added"),
            Line2D([0], [0], marker="o", ls="none", mfc="none", mec=MUTED, ms=4, mew=0.8, label="first swap")]
-    fig.legend(handles=leg, loc="lower left", bbox_to_anchor=(0.08, 0.0), frameon=False, fontsize=8,
-               handlelength=1.5, handletextpad=0.4, borderaxespad=0, ncol=3, columnspacing=1.0)
+    bleg = fig.legend(handles=leg, loc="lower left", bbox_to_anchor=(0.01, 0.0), frameon=False, fontsize=8,
+                      handlelength=1.5, handletextpad=0.4, borderaxespad=0, ncol=4, columnspacing=1.0)
 
     axe = fig.add_subplot(gs[0, 2])
     _p = axe.get_position(); axe.set_position([_p.x0 + 0.075, _p.y0, _p.width - 0.075, _p.height])
@@ -202,7 +203,13 @@ def main():
     axe.minorticks_off()
     axe.set_xlabel("step", fontsize=8, labelpad=1); axe.set_ylabel("$W$", fontsize=8, labelpad=1)
     axe.tick_params(width=0.8, length=2.5, labelsize=8, top=False, right=False)
-    axe.legend(loc="upper right", frameon=False, fontsize=8, handlelength=1.2, borderaxespad=0.1)
+    hc, lc = axe.get_legend_handles_labels()
+    hc.append(Line2D([0], [0], marker="o", ls="none", color=MUTED, ms=3.6))
+    lc.append(r"first $W\leq u$")
+    axe.legend(hc, lc, loc="upper right", frameon=False, fontsize=8, handlelength=1.2, borderaxespad=0.1)
+    fig.canvas.draw()
+    rr = fig.canvas.get_renderer()
+    assert bleg.get_window_extent(rr).x1 < axe.xaxis.label.get_window_extent(rr).x0 - 3, "bottom legend reaches 'step'"
     axe.set_title(r"$\bf{c}$  first $W\leq u$", fontsize=8, loc="left", pad=2)
     import re
     import figstyle

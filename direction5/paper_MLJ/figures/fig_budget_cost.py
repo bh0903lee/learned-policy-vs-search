@@ -17,9 +17,9 @@ TCH = os.path.join(S.RES, "mlj_s5_r_mlj_s5_teacher_steps.csv")
 LEARNERS = [("dagger_tight", "D4", 0.83), ("bc_tight", "D4", 0.95), ("ppo", "D16", 0.72),
             ("S4", "D16", 0.88), ("value_PE", "D16", 1.13)]
 YLIM = (20, 90)
-W_IN, H_IN = 372.0 / 72.0, 2.70
-AX_W, GAP, AX_B, AX_H = (1.92, 1.36, 0.81), 0.10, 0.90, 1.62
-LEG_X, LEG_Y0, LEG_DY = 0.05, 0.345, 0.150
+W_IN, H_IN = 372.0 / 72.0, 2.85
+AX_W, GAP, AX_B, AX_H = (1.92, 1.36, 0.81), 0.10, 1.05, 1.62
+LEG_X, LEG_Y0, LEG_DY = 0.05, 0.495, 0.150
 
 
 def read(path):
@@ -152,7 +152,9 @@ def main():
                    arrowprops=dict(arrowstyle="-|>", lw=0.6, color=col, mutation_scale=5, shrinkA=0, shrinkB=0), zorder=2)
         print(f"a  {key:13s} calls={calls[key]:.0f}  1x={s1[0]:.2f}  {top}={sE[0]:.2f}")
     a.set_xscale("log"); a.set_xlim(38, 2700); a.set_ylim(*YLIM)
-    a.set_xticks([60, 100, 200, 400, 1000, 2000]); a.set_xticklabels(["60", "100", "200", "400", "1000", "2000"])
+    a.set_xticks([61, 181, 421, 1021, 1981]); a.set_xticklabels(["61", "181", "421", "1021", "1981"])
+    a.set_xticks([121, 241, 301, 541, 781], minor=True); a.tick_params(axis="x", which="minor", length=2.0)
+    a.xaxis.set_minor_formatter(plt.NullFormatter())
     a.set_xlabel("Inference oracle calls per target")
     a.set_ylabel("Twelve-band mean satisfaction (%)")
     S.ygrid(a); S.panel(a, "a", "inference cost")
@@ -235,6 +237,9 @@ def main():
                         columnspacing=cs, handlelength=hl, **kw)
         fig.canvas.draw()
         print(f"legend row {row}: {lg.get_window_extent().width / fig.dpi:.2f} in of {W_IN - LEG_X:.2f}")
+    fig.text(LEG_X / W_IN, (LEG_Y0 - 3 * LEG_DY) / H_IN,
+             "Bars: 95% seed-bootstrap intervals, 20 seeds  ·  points offset horizontally for visibility",
+             fontsize=S.FS_X, color=S.INK, ha="left", va="bottom")
     if os.environ.get("FIG_CHECK"):
         check(fig)
     S.save(fig, "fig_budget_cost")

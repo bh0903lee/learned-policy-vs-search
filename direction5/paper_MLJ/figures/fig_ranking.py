@@ -72,7 +72,7 @@ def main():
     b = fig.add_axes([fx(left), fy(tick_zone), 1 - fx(left + right), fy(ph)])
     a = fig.add_axes([fx(left), fy(tick_zone + ph + gap), 1 - fx(left + right), fy(ph)], sharex=b)
     for ax, met, chance, ylim, yt, lab in ((a, "pair_acc", 50.0, (44, 90), [50, 60, 70, 80, 90], "random order"),
-                                           (b, "top1", ch, (10, 54), [20, 30, 40, 50], "random choice")):
+                                           (b, "top1", ch, (10, 54), [20, 30, 40, 50], "random choice,\nties counted")):
         ax.axhline(chance, **S.ZERO)
         for xx, (grp, lab_, col, mk, fill, v) in zip(xs, rows):
             m, lo, hi = v[met]
@@ -85,7 +85,7 @@ def main():
         ax.tick_params(axis="y", pad=2)
         from matplotlib.transforms import offset_copy
         ax.text(xlim[1], chance, lab, transform=offset_copy(ax.transData, fig=fig, x=-3, y=1.5, units="points"),
-                fontsize=S.FS_X, color=S.MUTED, ha="right", va="bottom")
+                fontsize=S.FS_X, color=S.MUTED, ha="right", va="bottom", linespacing=1.05)
     a.set_xlim(*xlim)
     a.tick_params(axis="x", labelbottom=False)
     b.set_xticks(xs)
